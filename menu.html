@@ -10,7 +10,11 @@
 <body class="page">
 
 <!-- MENU BUTTON -->
-<button class="menu-btn" onclick="toggleMenu()">☰</button>
+<button class="menu-btn" onclick="toggleMenu()" aria-label="Toggle menu">
+  <span></span>
+  <span></span>
+  <span></span>
+</button>
 
 <!-- OVERLAY -->
 <div class="overlay" id="overlay" onclick="toggleMenu()"></div>
@@ -50,7 +54,7 @@
         </div>
         <div class="ingredients">Ingredients: Quinoa, avocado, cherry tomatoes, lemon, olive oil, herbs</div>
         <div class="card-footer">
-          <span class="price">$12.00</span>
+          <span class="price">180 EGP</span>
           <button class="add-btn">+</button>
         </div>
       </div>
@@ -71,7 +75,7 @@
         </div>
         <div class="ingredients">Ingredients: Atlantic salmon, asparagus, brown rice, herbs, lemon</div>
         <div class="card-footer">
-          <span class="price">$18.50</span>
+          <span class="price">280 EGP</span>
           <button class="add-btn">+</button>
         </div>
       </div>
@@ -92,7 +96,7 @@
         </div>
         <div class="ingredients">Ingredients: Spinach, kale, green apple, ginger, chia seeds, pumpkin seeds</div>
         <div class="card-footer">
-          <span class="price">$9.00</span>
+          <span class="price">135 EGP</span>
           <button class="add-btn">+</button>
         </div>
       </div>
@@ -113,7 +117,197 @@
         </div>
         <div class="ingredients">Ingredients: Whole grain pasta, zucchini, bell peppers, tomatoes, basil pesto, olive oil</div>
         <div class="card-footer">
-          <span class="price">$14.00</span>
+          <span class="price">210 EGP</span>
+          <button class="add-btn">+</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Egyptian Cuisine Items -->
+    <div class="menu-card">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=500" alt="Koshari">
+        <span class="calories">520 Cal</span>
+      </div>
+      <div class="card-info">
+        <h3>Healthy Koshari</h3>
+        <p>Traditional Egyptian koshari with wholegrain pasta, lentils, chickpeas, and tomato sauce.</p>
+        <div class="nutrition-info">
+          <div class="macro">Protein: 22g</div>
+          <div class="macro">Carbs: 68g</div>
+          <div class="macro">Fats: 8g</div>
+        </div>
+        <div class="ingredients">Ingredients: Wholegrain pasta, brown lentils, chickpeas, tomato sauce, onions, garlic</div>
+        <div class="card-footer">
+          <span class="price">160 EGP</span>
+          <button class="add-btn">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1585238341710-4b4e6db51910?w=500" alt="Falafel">
+        <span class="calories">380 Cal</span>
+      </div>
+      <div class="card-info">
+        <h3>Crispy Falafel Wrap</h3>
+        <p>Golden falafel with fresh vegetables, tahini sauce, and whole wheat wrap.</p>
+        <div class="nutrition-info">
+          <div class="macro">Protein: 16g</div>
+          <div class="macro">Carbs: 42g</div>
+          <div class="macro">Fats: 18g</div>
+        </div>
+        <div class="ingredients">Ingredients: Chickpeas, falafel spice blend, whole wheat wrap, lettuce, tomato, tahini</div>
+        <div class="card-footer">
+          <span class="price">140 EGP</span>
+          <button class="add-btn">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1609501676725-7186f017a4b7?w=500" alt="Ful Medames">
+        <span class="calories">280 Cal</span>
+      </div>
+      <div class="card-info">
+        <h3>Ful Medames Plate</h3>
+        <p>Slow-cooked fava beans with garlic, lemon, and whole grain pita bread.</p>
+        <div class="nutrition-info">
+          <div class="macro">Protein: 18g</div>
+          <div class="macro">Carbs: 35g</div>
+          <div class="macro">Fats: 8g</div>
+        </div>
+        <div class="ingredients">Ingredients: Fava beans, garlic, lemon juice, olive oil, whole grain pita, parsley</div>
+        <div class="card-footer">
+          <span class="price">125 EGP</span>
+          <button class="add-btn">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1432139555190-58524dae6a55?w=500" alt="Grilled Chicken">
+        <span class="calories">420 Cal</span>
+      </div>
+      <div class="card-info">
+        <h3>Herb-Grilled Chicken Kabab</h3>
+        <p>Tender marinated chicken skewers with quinoa and roasted vegetables.</p>
+        <div class="nutrition-info">
+          <div class="macro">Protein: 40g</div>
+          <div class="macro">Carbs: 28g</div>
+          <div class="macro">Fats: 15g</div>
+        </div>
+        <div class="ingredients">Ingredients: Chicken breast, Egyptian spices, lemon, garlic, olive oil, quinoa</div>
+        <div class="card-footer">
+          <span class="price">260 EGP</span>
+          <button class="add-btn">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500" alt="Mezze">
+        <span class="calories">350 Cal</span>
+      </div>
+      <div class="card-info">
+        <h3>Egyptian Mezze Platter</h3>
+        <p>Selection of hummus, baba ganoush, fresh vegetables, and whole grain pita.</p>
+        <div class="nutrition-info">
+          <div class="macro">Protein: 14g</div>
+          <div class="macro">Carbs: 40g</div>
+          <div class="macro">Fats: 16g</div>
+        </div>
+        <div class="ingredients">Ingredients: Chickpeas, eggplant, tahini, fresh vegetables, whole grain pita, olive oil</div>
+        <div class="card-footer">
+          <span class="price">200 EGP</span>
+          <button class="add-btn">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500" alt="Lentil Soup">
+        <span class="calories">240 Cal</span>
+      </div>
+      <div class="card-info">
+        <h3>Egyptian Red Lentil Soup</h3>
+        <p>Creamy red lentil soup with cumin, served with whole grain bread.</p>
+        <div class="nutrition-info">
+          <div class="macro">Protein: 12g</div>
+          <div class="macro">Carbs: 32g</div>
+          <div class="macro">Fats: 6g</div>
+        </div>
+        <div class="ingredients">Ingredients: Red lentils, onions, garlic, cumin, vegetable broth, whole grain bread</div>
+        <div class="card-footer">
+          <span class="price">110 EGP</span>
+          <button class="add-btn">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500" alt="Sea Bass">
+        <span class="calories">390 Cal</span>
+      </div>
+      <div class="card-info">
+        <h3>Grilled Sea Bass Mediterranean</h3>
+        <p>Fresh sea bass with herbs, lemon, and steamed seasonal vegetables.</p>
+        <div class="nutrition-info">
+          <div class="macro">Protein: 38g</div>
+          <div class="macro">Carbs: 12g</div>
+          <div class="macro">Fats: 20g</div>
+        </div>
+        <div class="ingredients">Ingredients: Sea bass, Mediterranean herbs, lemon, olive oil, seasonal vegetables</div>
+        <div class="card-footer">
+          <span class="price">320 EGP</span>
+          <button class="add-btn">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500" alt="Molokhia">
+        <span class="calories">260 Cal</span>
+      </div>
+      <div class="card-info">
+        <h3>Molokhia with Lean Meat</h3>
+        <p>Traditional Egyptian molokhia with lean ground beef and white rice.</p>
+        <div class="nutrition-info">
+          <div class="macro">Protein: 24g</div>
+          <div class="macro">Carbs: 30g</div>
+          <div class="macro">Fats: 8g</div>
+        </div>
+        <div class="ingredients">Ingredients: Molokhia leaves, lean beef, garlic, coriander, olive oil, white rice</div>
+        <div class="card-footer">
+          <span class="price">195 EGP</span>
+          <button class="add-btn">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1568710846914-96b305d2aaeb?w=500" alt="Smoothie Bowl">
+        <span class="calories">300 Cal</span>
+      </div>
+      <div class="card-info">
+        <h3>Pomegranate Protein Smoothie</h3>
+        <p>Refreshing pomegranate and Greek yogurt smoothie bowl with granola and berries.</p>
+        <div class="nutrition-info">
+          <div class="macro">Protein: 20g</div>
+          <div class="macro">Carbs: 38g</div>
+          <div class="macro">Fats: 8g</div>
+        </div>
+        <div class="ingredients">Ingredients: Pomegranate, Greek yogurt, berries, granola, honey, almonds</div>
+        <div class="card-footer">
+          <span class="price">155 EGP</span>
           <button class="add-btn">+</button>
         </div>
       </div>

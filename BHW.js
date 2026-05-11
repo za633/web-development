@@ -6,8 +6,8 @@ function toggleMenu() {
   sidebar.classList.toggle("active");
   overlay.classList.toggle("active");
   document.body.classList.toggle("no-scroll");
-    const btn = document.querySelector(".menu-btn");
-    btn.textContent = sidebar.classList.contains("active") ? "✖" : "☰";
+  const btn = document.querySelector(".menu-btn");
+  btn.classList.toggle("active");
 }
 
 // قفل عند الضغط على لينك
@@ -115,7 +115,7 @@ function updateCartDisplay() {
   
   if (cart.length === 0) {
     cartItems.innerHTML = '<p class="empty-cart">Your cart is empty</p>';
-    if (cartTotal) cartTotal.textContent = '$0.00';
+    if (cartTotal) cartTotal.textContent = '0.00 EGP';
     return;
   }
   
@@ -131,14 +131,14 @@ function updateCartDisplay() {
     cartItem.innerHTML = `
       <div class="cart-item-info">
         <div class="cart-item-name">${item.name}</div>
-        <div class="cart-item-price">$${item.price.toFixed(2)} x ${item.quantity}</div>
+        <div class="cart-item-price">${item.price} EGP x ${item.quantity}</div>
       </div>
       <button class="cart-item-remove" onclick="removeFromCart(${index})">−</button>
     `;
     cartItems.appendChild(cartItem);
   });
   
-  if (cartTotal) cartTotal.textContent = '$' + total.toFixed(2);
+  if (cartTotal) cartTotal.textContent = total.toFixed(2) + ' EGP';
 }
 
 // Add to Cart button listeners (only on Menu page)
@@ -147,7 +147,7 @@ document.querySelectorAll('.add-btn').forEach(btn => {
     const card = this.closest('.menu-card');
     const name = card.querySelector('h3').textContent;
     const priceText = card.querySelector('.price').textContent;
-    const price = priceText.replace('$', '');
+    const price = priceText.replace(' EGP', '');
     addToCart(name, price);
   });
 });
