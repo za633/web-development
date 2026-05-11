@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="BHW.css">
+  <title>Better Health Way</title>
+</head>
+<body class="page">
+
+<button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+<div class="overlay" id="overlay" onclick="toggleMenu()"></div>
+
+<aside class="sidebar" id="sidebar">
+  <img class="logo" src="BHW.png" alt="Better Health Way Logo">
+  <nav>
+    <a href="HOME.html" class="link active">Home Page</a>
+    <a href="Nutrition.html" class="link">Nutrition Index</a>
+    <a href="Menu.html" class="link">Menu</a>
+    <a href="about.html" class="link">About</a>
+  </nav>
+  <button class="sign">Sign In</button>
+</aside>
+
+<main class="container">
+  <section id="home">
+    <div class="hero-content">
+      <h1>Welcome to <span >Better Health Way</span></h1>
+      <p>
+        Experience dining like never before. 
+        Discover culinary excellence with personalized menu recommendations tailored just for you.
+      </p>
+    </div>
+
+    <!-- BMR Calculation Section -->
+    <div class="bmr-section">
+      <h2>Let's Calculate Your Daily Calorie Needs</h2>
+      <p>We use your Basal Metabolic Rate (BMR) to determine the perfect calorie intake for your goals.</p>
+      
+      <div class="bmr-options">
+        <button class="bmr-btn" onclick="startBMRCalculation()">Start with Manual BMR Calculation</button>
+        <button class="bmr-btn secondary" onclick="skipBMR()">Skip and Continue</button>
+      </div>
+    </div>
+
+    <!-- BMR Input Form (hidden initially) -->
+    <div id="bmrForm" class="bmr-form" style="display: none;">
+      <h3>Enter Your Details</h3>
+      <form id="bmrCalculationForm">
+        <div class="form-group">
+          <label for="gender">Gender:</label>
+          <select id="gender" required>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="weight">Weight (kg):</label>
+          <input type="number" id="weight" required>
+        </div>
+        <div class="form-group">
+          <label for="height">Height (cm):</label>
+          <input type="number" id="height" required>
+        </div>
+        <div class="form-group">
+          <label for="age">Age:</label>
+          <input type="number" id="age" required>
+        </div>
+        <button type="submit" class="calculate-btn">Calculate BMR</button>
+      </form>
+      <div id="bmrResult" class="bmr-result" style="display: none;"></div>
+    </div>
+
+    <!-- Activity Level Selection -->
+    <div id="activitySection" class="form-section" style="display: none;">
+      <h3>Select Your Activity Level</h3>
+      <select id="activityLevel">
+        <option value="1.2">Sedentary (little or no exercise)</option>
+        <option value="1.375">Lightly active (light exercise 1-3 days/week)</option>
+        <option value="1.55">Moderately active (moderate exercise 3-5 days/week)</option>
+        <option value="1.725">Very active (hard exercise 6-7 days/week)</option>
+        <option value="1.9">Extremely active (very hard exercise & physical job)</option>
+      </select>
+      <button onclick="nextToGoal()" class="next-btn">Next</button>
+    </div>
+
+    <!-- Goal Selection -->
+    <div id="goalSection" class="form-section" style="display: none;">
+      <h3>What is your goal?</h3>
+      <select id="goal">
+        <option value="maintain">Maintain weight</option>
+        <option value="lose">Lose weight</option>
+        <option value="gain">Gain weight</option>
+      </select>
+      <button onclick="nextToWeightChange()" class="next-btn">Next</button>
+    </div>
+
+    <!-- Weight Change Selection -->
+    <div id="weightChangeSection" class="form-section" style="display: none;">
+      <h3>How much weight per week?</h3>
+      <select id="weightChange">
+        <option value="0.25">0.25 kg (0.5 lb)</option>
+        <option value="0.5">0.5 kg (1 lb)</option>
+        <option value="0.75">0.75 kg (1.5 lb)</option>
+        <option value="1">1 kg (2 lb)</option>
+      </select>
+      <button onclick="calculateCalories()" class="next-btn">Calculate Calories</button>
+    </div>
+
+    <!-- Calories Result -->
+    <div id="caloriesResult" class="result-section" style="display: none;">
+      <h3>Your Daily Calorie Needs</h3>
+      <p id="caloriesDisplay"></p>
+      <button onclick="nextToAllergies()" class="next-btn">Continue</button>
+    </div>
+
+    <!-- Allergies Section -->
+    <div id="allergiesSection" class="form-section" style="display: none;">
+      <h3>Do you have any food allergies or intolerances?</h3>
+      
+      <div class="allergy-group">
+        <h4>Food Allergies (Severe - Complete Avoidance)</h4>
+        <div class="checkbox-group">
+          <label><input type="checkbox" name="allergy" value="milk"> Milk (Dairy Protein)</label>
+          <label><input type="checkbox" name="allergy" value="nuts"> Nuts</label>
+          <label><input type="checkbox" name="allergy" value="eggs"> Eggs</label>
+          <label><input type="checkbox" name="allergy" value="gluten"> Gluten</label>
+          <label><input type="checkbox" name="allergy" value="fish"> Fish</label>
+        </div>
+      </div>
+      
+      <div class="allergy-group">
+        <h4>Food Intolerances (Reduce - Suggest Alternatives)</h4>
+        <div class="checkbox-group">
+          <label><input type="checkbox" name="intolerance" value="lactose"> Lactose (Milk Sugar)</label>
+          <label><input type="checkbox" name="intolerance" value="caffeine"> Caffeine</label>
+          <label><input type="checkbox" name="intolerance" value="gluten_mild"> Gluten (Mild Sensitivity)</label>
+          <label><input type="checkbox" name="intolerance" value="onion"> Onion / Garlic</label>
+          <label><input type="checkbox" name="intolerance" value="fatty"> Fatty Foods</label>
+        </div>
+      </div>
+      
+      <button onclick="nextToIngredients()" class="next-btn">Continue</button>
+    </div>
+
+    <!-- Ingredients Preferences -->
+    <div id="ingredientsSection" class="form-section" style="display: none;">
+      <h3>Which ingredients do you dislike?</h3>
+      <p>Check any ingredients you prefer to avoid:</p>
+      <div class="ingredients-grid">
+        <label><input type="checkbox" name="dislike" value="quinoa"> Quinoa</label>
+        <label><input type="checkbox" name="dislike" value="avocado"> Avocado</label>
+        <label><input type="checkbox" name="dislike" value="salmon"> Salmon</label>
+        <label><input type="checkbox" name="dislike" value="asparagus"> Asparagus</label>
+        <label><input type="checkbox" name="dislike" value="brown_rice"> Brown Rice</label>
+        <label><input type="checkbox" name="dislike" value="spinach"> Spinach</label>
+        <label><input type="checkbox" name="dislike" value="kale"> Kale</label>
+        <label><input type="checkbox" name="dislike" value="ginger"> Ginger</label>
+        <label><input type="checkbox" name="dislike" value="pasta"> Whole Grain Pasta</label>
+        <label><input type="checkbox" name="dislike" value="zucchini"> Zucchini</label>
+        <label><input type="checkbox" name="dislike" value="bell_peppers"> Bell Peppers</label>
+        <label><input type="checkbox" name="dislike" value="tomatoes"> Tomatoes</label>
+        <label><input type="checkbox" name="dislike" value="basil"> Basil</label>
+        <label><input type="checkbox" name="dislike" value="olive_oil"> Olive Oil</label>
+        <label><input type="checkbox" name="dislike" value="lemon"> Lemon</label>
+        <label><input type="checkbox" name="dislike" value="herbs"> Herbs</label>
+      </div>
+      <button onclick="saveProfile()" class="next-btn">Save Profile & Get Recommendations</button>
+    </div>
+
+    <!-- Meal Recommendations -->
+    <div id="mealRecommendations" class="meal-section" style="display: none;">
+      <h3>Your Personalized Meal Plan</h3>
+      <div class="meal-plan">
+        <div class="meal-item">
+          <h4>Breakfast</h4>
+          <p id="breakfastMeal">Quinoa Summer Salad</p>
+          <button onclick="refreshMeal('breakfast')" class="refresh-btn">🔄 Refresh</button>
+          <button onclick="orderMeal('breakfast')" class="order-btn">Order Now</button>
+        </div>
+        <div class="meal-item">
+          <h4>Lunch</h4>
+          <p id="lunchMeal">Grilled Salmon</p>
+          <button onclick="refreshMeal('lunch')" class="refresh-btn">🔄 Refresh</button>
+          <button onclick="orderMeal('lunch')" class="order-btn">Order Now</button>
+        </div>
+        <div class="meal-item">
+          <h4>Dinner</h4>
+          <p id="dinnerMeal">Whole Grain Pasta</p>
+          <button onclick="refreshMeal('dinner')" class="refresh-btn">🔄 Refresh</button>
+          <button onclick="orderMeal('dinner')" class="order-btn">Order Now</button>
+        </div>
+      </div>
+    </div>
+
+  </section>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-content">
+    <div class="footer-section">
+      <h3>Better Health Way</h3>
+      <p>Premium personalized dining experience</p>
+    </div>
+    <div class="footer-section">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="HOME.html">Home Page</a></li>
+        <li><a href="Nutrition.html">Nutrition Index</a></li>
+        <li><a href="Menu.html">Menu</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </div>
+    <div class="footer-section">
+      <h4>Contact</h4>
+      <p>Email: reservations@bhw.com</p>
+      <p>Phone: +971-4-XXX-XXXX</p>
+      <p>Hours: Open Daily 11AM-11PM</p>
+    </div>
+    <div class="footer-section">
+      <h4>Follow Us</h4>
+      <div class="social-links">
+        <a href="#">Facebook</a> | 
+        <a href="#">Instagram</a> | 
+        <a href="#">Twitter</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Better Health Way Restaurant. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="BHW.js"></script>
+</body>
+</html>
