@@ -76,7 +76,7 @@ function toggleCart() {
 }
 
 function addToCart(name, price) {
-  const existingItem = cart.find(item => item.name === name);
+  const existingItem = cart.find(item => item.name === name && !item.details);
   if (existingItem) {
     existingItem.quantity++;
   } else {
@@ -89,6 +89,19 @@ function addToCart(name, price) {
   saveCart();
   updateCartDisplay();
   showNotification(`${name} added to cart!`);
+}
+
+function addCustomItemToCart(customItem) {
+  cart.push({
+    name: customItem.name,
+    price: parseFloat(customItem.price || 0),
+    quantity: customItem.quantity || 1,
+    details: customItem.details || [],
+    nutrients: customItem.nutrients || { calories: 0, protein: 0, carbs: 0, fats: 0 }
+  });
+  saveCart();
+  updateCartDisplay();
+  showNotification(`${customItem.name} added to cart!`);
 }
 
 function removeFromCart(index) {
@@ -123,16 +136,24 @@ function updateCartDisplay() {
   cartItems.innerHTML = '';
   
   cart.forEach((item, index) => {
-    const itemTotal = item.price * item.quantity;
+    let itemTotal = (item.price || 0) * item.quantity;
     total += itemTotal;
     
     const cartItem = document.createElement('div');
     cartItem.className = 'cart-item';
+    let detailsHtml = '';
+    if (item.details && item.details.length) {
+      detailsHtml = `<div class="cart-item-details"><strong>Ingredients:</strong><ul>${item.details.map(detail => `<li>${detail}</li>`).join('')}</ul></div>`;
+    }
+    if (item.nutrients) {
+      detailsHtml += `<div class="cart-item-nutrients">Calories: ${item.nutrients.calories} | Protein: ${item.nutrients.protein}g | Carbs: ${item.nutrients.carbs}g | Fats: ${item.nutrients.fats}g</div>`;
+    }
     cartItem.innerHTML = `
       <div class="cart-item-info">
         <div class="cart-item-name">${item.name}</div>
-        <div class="cart-item-price">${item.price} EGP x ${item.quantity}</div>
+        <div class="cart-item-price">${item.price || 0} EGP x ${item.quantity}</div>
       </div>
+      ${detailsHtml}
       <button class="cart-item-remove" onclick="removeFromCart(${index})">−</button>
     `;
     cartItems.appendChild(cartItem);
@@ -225,11 +246,32 @@ let userProfile = {
   allergies: [], intolerances: [], dislikes: [], weightChange: 0
 };
 
-const meals = {
-  breakfast: ['Quinoa Summer Salad', 'Green Detox Bowl', 'Whole Grain Pasta'],
-  lunch: ['Grilled Salmon', 'Quinoa Summer Salad', 'Whole Grain Pasta'],
-  dinner: ['Grilled Salmon', 'Green Detox Bowl', 'Whole Grain Pasta']
-};
+const menuItems = [
+  { name: 'Greek Yogurt Parfait', calories: 280, mealTypes: ['breakfast'] },
+  { name: 'Oatmeal with Almonds', calories: 320, mealTypes: ['breakfast'] },
+  { name: 'French Toast', calories: 220, mealTypes: ['breakfast'] },
+  { name: 'Avocado Toast', calories: 260, mealTypes: ['breakfast'] },
+
+  { name: 'Grilled Chicken Breast', calories: 380, mealTypes: ['lunch', 'dinner'] },
+  { name: 'Grilled Salmon', calories: 450, mealTypes: ['lunch', 'dinner'] },
+  { name: 'Lean Beef with Vegetables', calories: 420, mealTypes: ['lunch', 'dinner'] },
+  { name: 'Baked Cod with Sweet Potato', calories: 340, mealTypes: ['lunch', 'dinner'] },
+
+  { name: 'Caesar Salad with Chicken', calories: 320, mealTypes: ['lunch', 'dinner'] },
+  { name: 'Mediterranean Greek Salad', calories: 280, mealTypes: ['lunch', 'dinner'] },
+  { name: 'Asian Sesame Chicken Salad', calories: 300, mealTypes: ['lunch', 'dinner'] },
+  { name: 'Caprese Salad', calories: 220, mealTypes: ['lunch', 'dinner'] },
+
+  { name: 'Buddha Bowl', calories: 420, mealTypes: ['lunch', 'dinner'] },
+  { name: 'Poke Bowl', calories: 380, mealTypes: ['lunch', 'dinner'] },
+  { name: 'Mediterranean Bowl', calories: 380, mealTypes: ['lunch', 'dinner'] },
+  { name: 'Asian Stir-fry Bowl', calories: 350, mealTypes: ['lunch', 'dinner'] },
+
+  { name: 'Hummus with Veggies', calories: 180, mealTypes: ['snack'] },
+  { name: 'Mixed Nuts & Berries', calories: 220, mealTypes: ['snack'] },
+  { name: 'Greek Yogurt with Granola', calories: 240, mealTypes: ['snack'] },
+  { name: 'Rice Cakes with Almond Butter', calories: 160, mealTypes: ['snack'] }
+];
 
 function startBMRCalculation() {
   document.getElementById('bmrForm').style.display = 'block';
@@ -239,6 +281,21 @@ function startBMRCalculation() {
 function skipBMR() {
   document.getElementById('activitySection').style.display = 'block';
   document.querySelector('.bmr-section').style.display = 'none';
+}
+
+function showInbodyPrompt() {
+  const bmrInput = prompt('Please enter your BMR from your Inbody report:');
+  if (bmrInput !== null && bmrInput.trim() !== '') {
+    const bmrValue = parseFloat(bmrInput);
+    if (!isNaN(bmrValue) && bmrValue > 0) {
+      userProfile.bmr = bmrValue;
+      document.querySelector('.bmr-section').style.display = 'none';
+      document.getElementById('activitySection').style.display = 'block';
+      showNotification(`BMR set to ${bmrValue.toFixed(0)} calories per day`);
+    } else {
+      showNotification('Please enter a valid BMR value');
+    }
+  }
 }
 
 const BMR_API_URL = 'http://127.0.0.1:5000/calculate_bmr';
@@ -341,6 +398,7 @@ function calculateCalories() {
   }
   
   userProfile.tdee = tdee;
+  userProfile.dailyCalories = calories;
   document.getElementById('caloriesDisplay').textContent = `You need ${calories.toFixed(0)} calories per day to ${goal} weight.`;
   document.getElementById('weightChangeSection').style.display = 'none';
   document.getElementById('caloriesResult').style.display = 'block';
@@ -377,26 +435,51 @@ function saveProfile() {
   document.getElementById('mealRecommendations').style.display = 'block';
 }
 
-function generateMeals() {
-  // Simple meal generation based on preferences
-  const breakfastOptions = meals.breakfast.filter(meal => !isExcluded(meal));
-  const lunchOptions = meals.lunch.filter(meal => !isExcluded(meal));
-  const dinnerOptions = meals.dinner.filter(meal => !isExcluded(meal));
-  
-  document.getElementById('breakfastMeal').textContent = breakfastOptions[Math.floor(Math.random() * breakfastOptions.length)] || 'Custom Meal';
-  document.getElementById('lunchMeal').textContent = lunchOptions[Math.floor(Math.random() * lunchOptions.length)] || 'Custom Meal';
-  document.getElementById('dinnerMeal').textContent = dinnerOptions[Math.floor(Math.random() * dinnerOptions.length)] || 'Custom Meal';
+function getMealBudget() {
+  const dailyCalories = userProfile.dailyCalories || userProfile.tdee || 2000;
+  return {
+    breakfast: Math.round(dailyCalories * 0.22),
+    lunch: Math.round(dailyCalories * 0.34),
+    dinner: Math.round(dailyCalories * 0.34)
+  };
 }
 
-function isExcluded(meal) {
-  // Check if meal contains excluded ingredients (simplified)
+function selectMealItem(items, targetCalories) {
+  if (!items.length) return null;
+  const ranked = items.slice().sort((a, b) => Math.abs(a.calories - targetCalories) - Math.abs(b.calories - targetCalories));
+  const topChoices = ranked.slice(0, Math.min(3, ranked.length));
+  return topChoices[Math.floor(Math.random() * topChoices.length)];
+}
+
+function getOptionsFor(mealType) {
+  return menuItems.filter(item => item.mealTypes.includes(mealType) && !isExcluded(item));
+}
+
+function generateMeals() {
+  const budget = getMealBudget();
+
+  const breakfastItem = selectMealItem(getOptionsFor('breakfast'), budget.breakfast);
+  const lunchItem = selectMealItem(getOptionsFor('lunch'), budget.lunch);
+  const dinnerItem = selectMealItem(getOptionsFor('dinner'), budget.dinner);
+
+  document.getElementById('breakfastMeal').textContent = breakfastItem?.name || 'Custom Meal';
+  document.getElementById('lunchMeal').textContent = lunchItem?.name || 'Custom Meal';
+  document.getElementById('dinnerMeal').textContent = dinnerItem?.name || 'Custom Meal';
+}
+
+function isExcluded(menuItem) {
   const exclusions = [...userProfile.allergies, ...userProfile.intolerances, ...userProfile.dislikes];
-  // For simplicity, assume meals don't contain excluded items; in real app, check ingredients
-  return false; // Placeholder
+  // Keep recommendation filtering minimal; actual ingredient-level mapping can be added later.
+  return false;
 }
 
 function refreshMeal(mealType) {
-  generateMeals(); // Regenerate all for simplicity
+  const budget = getMealBudget();
+  const mealItem = selectMealItem(getOptionsFor(mealType), budget[mealType]);
+  const targetElement = document.getElementById(`${mealType}Meal`);
+  if (mealItem && targetElement) {
+    targetElement.textContent = mealItem.name;
+  }
 }
 
 function orderMeal(mealType) {

@@ -24,9 +24,9 @@
   <img class="logo" src="BHW.png" alt="logo">
 
   <nav>
-    <a href="HOME.html" class="link">Home Page</a>
+     <a href="Menu.html" class="link active">Menu</a>
+    <a href="HOME.html" class="link">Breath Nutrition Planner</a>
     <a href="Nutrition.html" class="link">Nutrition Index</a>
-    <a href="Menu.html" class="link active">Menu</a>
     <a href="about.html" class="link">About</a>
   </nav>
 
@@ -38,127 +38,79 @@
   <h1 class="menu-title">Our Signature Menu</h1>
   <p>Handcrafted dishes created by award-winning chefs, each thoughtfully prepared with premium ingredients</p>
 
+  <div class="category-nav">
+    <button class="category-filter-btn active" data-category="Breakfast">Breakfast</button>
+     <button class="category-filter-btn active" data-category="Sweet Breakfast">Sweet Breakfast</button>
+    <button class="category-filter-btn" data-category="Healthy Meals">Healthy Meals</button>
+    <button class="category-filter-btn" data-category="Sandwiches">Sandwiches</button>
+    <button class="category-filter-btn" data-category="Salads">Salads</button>
+    <button class="category-filter-btn" data-category="Bakery">Bakery</button>
+    <button class="category-filter-btn" data-category="Desserts">Desserts</button>
+    <button class="category-filter-btn" data-category="Make Your Own">Make Your Own</button>
+     <button class="category-filter-btn" data-category="Cold Drinks">Cold Drinks</button>
+     <button class="category-filter-btn" data-category="Hot Drinks">Hot Drinks</button>
+  </div>
+
   <div class="menu-grid">
-    <div class="menu-card">
+    <!-- BREAKFAST SECTION -->
+    <div class="menu-category-header" data-menu-category="Sweet Breakfast">🌅 Sweet Breakfast</div>
+
+    <div class="menu-card" data-menu-category="Sweet Breakfast">
       <div class="card-image">
-        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500" alt="Salad">
+        <img src="https://foolproofliving.com/wp-content/uploads/2017/12/Greek-Yogurt-Parfait-with-fruit-600x600.jpg" alt="Greek Yogurt Parfait">
+        <span class="calories">280 Cal</span>
+      </div>
+      <div class="card-info">
+        <h3>Greek Yogurt Parfait</h3>
+        <p>Creamy Greek yogurt with granola, honey, and fresh mixed berries.</p>
+        <div class="nutrition-info">
+          <div class="macro">Protein: 18g</div>
+          <div class="macro">Carbs: 38g</div>
+          <div class="macro">Fats: 6g</div>
+        </div>
+        <div class="ingredients">Ingredients: Greek yogurt, granola, berries, honey, almonds</div>
+        <div class="card-footer">
+          <span class="price">120 EGP</span>
+          <button class="add-btn">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card" data-menu-category="Sweet Breakfast">
+      <div class="card-image">
+        <img src="https://www.almonds.org/sites/default/files/2021-03/Almond%20Mode%20Oats%201240x827.jpg" alt="Oatmeal">
         <span class="calories">320 Cal</span>
       </div>
       <div class="card-info">
-        <h3>Quinoa Summer Salad</h3>
-        <p>Fresh quinoa with avocado, cherry tomatoes, and lemon dressing.</p>
+        <h3>Oatmeal with Almonds</h3>
+        <p>Whole grain oatmeal topped with almonds, blueberries, cinnamon, and honey.</p>
         <div class="nutrition-info">
-          <div class="macro">Protein: 15g</div>
-          <div class="macro">Carbs: 45g</div>
-          <div class="macro">Fats: 12g</div>
-        </div>
-        <div class="ingredients">Ingredients: Quinoa, avocado, cherry tomatoes, lemon, olive oil, herbs</div>
-        <div class="card-footer">
-          <span class="price">180 EGP</span>
-          <button class="add-btn">+</button>
-        </div>
-      </div>
-    </div>
-
-    <div class="menu-card">
-      <div class="card-image">
-        <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=500" alt="Salmon">
-        <span class="calories">450 Cal</span>
-      </div>
-      <div class="card-info">
-        <h3>Grilled Salmon</h3>
-        <p>Atlantic salmon served with steamed asparagus and brown rice.</p>
-        <div class="nutrition-info">
-          <div class="macro">Protein: 35g</div>
-          <div class="macro">Carbs: 10g</div>
-          <div class="macro">Fats: 28g</div>
-        </div>
-        <div class="ingredients">Ingredients: Atlantic salmon, asparagus, brown rice, herbs, lemon</div>
-        <div class="card-footer">
-          <span class="price">280 EGP</span>
-          <button class="add-btn">+</button>
-        </div>
-      </div>
-    </div>
-
-    <div class="menu-card">
-      <div class="card-image">
-        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500" alt="Smoothie">
-        <span class="calories">210 Cal</span>
-      </div>
-      <div class="card-info">
-        <h3>Green Detox Bowl</h3>
-        <p>Spinach, kale, green apple, and ginger with protein seeds.</p>
-        <div class="nutrition-info">
-          <div class="macro">Protein: 8g</div>
-          <div class="macro">Carbs: 30g</div>
-          <div class="macro">Fats: 8g</div>
-        </div>
-        <div class="ingredients">Ingredients: Spinach, kale, green apple, ginger, chia seeds, pumpkin seeds</div>
-        <div class="card-footer">
-          <span class="price">135 EGP</span>
-          <button class="add-btn">+</button>
-        </div>
-      </div>
-    </div>
-
-    <div class="menu-card">
-      <div class="card-image">
-        <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=500" alt="Pasta">
-        <span class="calories">380 Cal</span>
-      </div>
-      <div class="card-info">
-        <h3>Whole Grain Pasta</h3>
-        <p>Roasted vegetables and homemade basil pesto sauce.</p>
-        <div class="nutrition-info">
-          <div class="macro">Protein: 18g</div>
-          <div class="macro">Carbs: 55g</div>
+          <div class="macro">Protein: 12g</div>
+          <div class="macro">Carbs: 48g</div>
           <div class="macro">Fats: 10g</div>
         </div>
-        <div class="ingredients">Ingredients: Whole grain pasta, zucchini, bell peppers, tomatoes, basil pesto, olive oil</div>
+        <div class="ingredients">Ingredients: Rolled oats, almonds, cinnamon, honey, milk</div>
         <div class="card-footer">
-          <span class="price">210 EGP</span>
+          <span class="price">95 EGP</span>
           <button class="add-btn">+</button>
         </div>
       </div>
     </div>
 
-    <!-- Egyptian Cuisine Items -->
-    <div class="menu-card">
+    <div class="menu-card" data-menu-category="Sweet Breakfast">
       <div class="card-image">
-        <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=500" alt="Koshari">
-        <span class="calories">520 Cal</span>
+        <img src="https://healthecooks.com/mediaRouter/v3/image/13209/accessKey/762/W1UiPXyRAyON6Icc/dyDc1mghN6KVKSQV/format/webp/cropType/3/width/1200" alt="French Toast">
+        <span class="calories">220 Cal</span>
       </div>
       <div class="card-info">
-        <h3>Healthy Koshari</h3>
-        <p>Traditional Egyptian koshari with wholegrain pasta, lentils, chickpeas, and tomato sauce.</p>
+        <h3>French Toast</h3>
+        <p>Soft, golden French toast topped with fresh berries and a drizzle of maple syrup.</p>
         <div class="nutrition-info">
-          <div class="macro">Protein: 22g</div>
-          <div class="macro">Carbs: 68g</div>
-          <div class="macro">Fats: 8g</div>
-        </div>
-        <div class="ingredients">Ingredients: Wholegrain pasta, brown lentils, chickpeas, tomato sauce, onions, garlic</div>
-        <div class="card-footer">
-          <span class="price">160 EGP</span>
-          <button class="add-btn">+</button>
-        </div>
-      </div>
-    </div>
-
-    <div class="menu-card">
-      <div class="card-image">
-        <img src="https://images.unsplash.com/photo-1585238341710-4b4e6db51910?w=500" alt="Falafel">
-        <span class="calories">380 Cal</span>
-      </div>
-      <div class="card-info">
-        <h3>Crispy Falafel Wrap</h3>
-        <p>Golden falafel with fresh vegetables, tahini sauce, and whole wheat wrap.</p>
-        <div class="nutrition-info">
-          <div class="macro">Protein: 16g</div>
-          <div class="macro">Carbs: 42g</div>
+          <div class="macro">Protein: 12g</div>
+          <div class="macro">Carbs: 45g</div>
           <div class="macro">Fats: 18g</div>
         </div>
-        <div class="ingredients">Ingredients: Chickpeas, falafel spice blend, whole wheat wrap, lettuce, tomato, tahini</div>
+        <div class="ingredients">Ingredients: Bread, eggs, butter, milk, cinnamon, berries, maple syrup</div>
         <div class="card-footer">
           <span class="price">140 EGP</span>
           <button class="add-btn">+</button>
@@ -166,83 +118,305 @@
       </div>
     </div>
 
-    <div class="menu-card">
+    <div class="menu-card" data-menu-category="Breakfast">
       <div class="card-image">
-        <img src="https://images.unsplash.com/photo-1609501676725-7186f017a4b7?w=500" alt="Ful Medames">
-        <span class="calories">280 Cal</span>
+        <img src="https://totaste.com/wp-content/uploads/2025/09/Avocado-Base-Recipe-Image-1-scaled.jpeg" alt="Whole Grain Toast">
+        <span class="calories">260 Cal</span>
       </div>
       <div class="card-info">
-        <h3>Ful Medames Plate</h3>
-        <p>Slow-cooked fava beans with garlic, lemon, and whole grain pita bread.</p>
+        <h3>Avocado Toast</h3>
+        <p>Whole grain toast with fresh avocado, tomato, and a drizzle of olive oil.</p>
         <div class="nutrition-info">
-          <div class="macro">Protein: 18g</div>
+          <div class="macro">Protein: 9g</div>
+          <div class="macro">Carbs: 30g</div>
+          <div class="macro">Fats: 14g</div>
+        </div>
+        <div class="ingredients">Ingredients: Whole grain bread, avocado, tomato, olive oil, lemon</div>
+        <div class="card-footer">
+          <span class="price">130 EGP</span>
+          <button class="add-btn">+</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- HEALTHY MEALS SECTION -->
+    <div class="menu-category-header" data-menu-category="Healthy Meals">🍗 HEALTHY MEALS</div>
+
+    <div class="menu-card" data-menu-category="Healthy Meals">
+      <div class="card-image">
+        <img src="https://cdn.easychef.ai/Grilled%20Chicken%20with%20Broccoli%20and%20Brown%20Rice.jpg" alt="Grilled Chicken">
+        <span class="calories">380 Cal</span>
+      </div>
+      <div class="card-info">
+        <h3>Grilled Chicken Breast</h3>
+        <p>Herb-grilled chicken breast with brown rice and steamed broccoli.</p>
+        <div class="nutrition-info">
+          <div class="macro">Protein: 42g</div>
           <div class="macro">Carbs: 35g</div>
           <div class="macro">Fats: 8g</div>
         </div>
-        <div class="ingredients">Ingredients: Fava beans, garlic, lemon juice, olive oil, whole grain pita, parsley</div>
+        <div class="ingredients">Ingredients: Chicken breast, herbs, brown rice, broccoli, olive oil</div>
         <div class="card-footer">
-          <span class="price">125 EGP</span>
+          <span class="price">220 EGP</span>
           <button class="add-btn">+</button>
         </div>
       </div>
     </div>
 
-    <div class="menu-card">
+    <div class="menu-card" data-menu-category="Healthy Meals">
       <div class="card-image">
-        <img src="https://images.unsplash.com/photo-1432139555190-58524dae6a55?w=500" alt="Grilled Chicken">
+        <img src="https://www.powerof5life.com/wp-content/uploads/salmon-sweet-potatoes-asparagus-2021-03-e1651195408379.jpg" alt="Salmon">
+        <span class="calories">450 Cal</span>
+      </div>
+      <div class="card-info">
+        <h3>Grilled Salmon</h3>
+        <p>Omega-3 rich salmon with sweet potato and asparagus.</p>
+        <div class="nutrition-info">
+          <div class="macro">Protein: 38g</div>
+          <div class="macro">Carbs: 32g</div>
+          <div class="macro">Fats: 20g</div>
+        </div>
+        <div class="ingredients">Ingredients: Salmon fillet, sweet potato, asparagus, lemon, herbs</div>
+        <div class="card-footer">
+          <span class="price">280 EGP</span>
+          <button class="add-btn">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card" data-menu-category="Healthy Meals">
+      <div class="card-image">
+        <img src="https://thewholecook.com/wp-content/uploads/2023/01/Steak-with-Roasted-Veggies-1-3.jpg" alt="Lean Beef">
         <span class="calories">420 Cal</span>
       </div>
       <div class="card-info">
-        <h3>Herb-Grilled Chicken Kabab</h3>
-        <p>Tender marinated chicken skewers with quinoa and roasted vegetables.</p>
+        <h3>Lean Beef with Vegetables</h3>
+        <p>Grilled lean beef with roasted zucchini, carrots, and quinoa.</p>
         <div class="nutrition-info">
           <div class="macro">Protein: 40g</div>
-          <div class="macro">Carbs: 28g</div>
-          <div class="macro">Fats: 15g</div>
-        </div>
-        <div class="ingredients">Ingredients: Chicken breast, Egyptian spices, lemon, garlic, olive oil, quinoa</div>
-        <div class="card-footer">
-          <span class="price">260 EGP</span>
-          <button class="add-btn">+</button>
-        </div>
-      </div>
-    </div>
-
-    <div class="menu-card">
-      <div class="card-image">
-        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500" alt="Mezze">
-        <span class="calories">350 Cal</span>
-      </div>
-      <div class="card-info">
-        <h3>Egyptian Mezze Platter</h3>
-        <p>Selection of hummus, baba ganoush, fresh vegetables, and whole grain pita.</p>
-        <div class="nutrition-info">
-          <div class="macro">Protein: 14g</div>
-          <div class="macro">Carbs: 40g</div>
+          <div class="macro">Carbs: 30g</div>
           <div class="macro">Fats: 16g</div>
         </div>
-        <div class="ingredients">Ingredients: Chickpeas, eggplant, tahini, fresh vegetables, whole grain pita, olive oil</div>
+        <div class="ingredients">Ingredients: Lean beef, zucchini, carrots, quinoa, olive oil, herbs</div>
         <div class="card-footer">
-          <span class="price">200 EGP</span>
+          <span class="price">250 EGP</span>
           <button class="add-btn">+</button>
         </div>
       </div>
     </div>
 
-    <div class="menu-card">
+    <div class="menu-card" data-menu-category="Healthy Meals">
       <div class="card-image">
-        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500" alt="Lentil Soup">
+        <img src="https://panamei.com/wp-content/uploads/2018/08/Oven-Roasted-Cod-with-Green-Beans-and-Potatoes.jpg" alt="Baked Cod">
+        <span class="calories">340 Cal</span>
+      </div>
+      <div class="card-info">
+        <h3>Baked Cod with Sweet Potato</h3>
+        <p>White fish with roasted sweet potato and green beans.</p>
+        <div class="nutrition-info">
+          <div class="macro">Protein: 36g</div>
+          <div class="macro">Carbs: 35g</div>
+          <div class="macro">Fats: 7g</div>
+        </div>
+        <div class="ingredients">Ingredients: Cod fillet, sweet potato, green beans, lemon, herbs</div>
+        <div class="card-footer">
+          <span class="price">240 EGP</span>
+          <button class="add-btn">+</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- SALADS SECTION -->
+    <div class="menu-category-header" data-menu-category="Salads">🥗 SALADS</div>
+
+    <div class="menu-card" data-menu-category="Salads">
+      <div class="card-image">
+        <img src="https://www.modernfoodstories.com/wp-content/uploads/2025/06/Chicken-Caesar-Salad-5-blog-main.jpg" alt="Caesar Salad">
+        <span class="calories">320 Cal</span>
+      </div>
+      <div class="card-info">
+        <h3>Caesar Salad with Chicken</h3>
+        <p>Fresh romaine lettuce with grilled chicken, parmesan, and light Caesar dressing.</p>
+        <div class="nutrition-info">
+          <div class="macro">Protein: 32g</div>
+          <div class="macro">Carbs: 12g</div>
+          <div class="macro">Fats: 14g</div>
+        </div>
+        <div class="ingredients">Ingredients: Romaine lettuce, chicken breast, parmesan, croutons, Caesar dressing</div>
+        <div class="card-footer">
+          <span class="price">170 EGP</span>
+          <button class="add-btn">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card" data-menu-category="Salads">
+      <div class="card-image">
+        <img src="https://www.primalkitchen.com/cdn/shop/articles/20240905221054-pk-greek-salad-0214-min.jpg?v=1725643684" alt="Mediterranean Salad">
+        <span class="calories">280 Cal</span>
+      </div>
+      <div class="card-info">
+        <h3>Mediterranean Greek Salad</h3>
+        <p>Mixed greens with feta cheese, olives, tomatoes, onions and cucumber.</p>
+        <div class="nutrition-info">
+          <div class="macro">Protein: 10g</div>
+          <div class="macro">Carbs: 18g</div>
+          <div class="macro">Fats: 18g</div>
+        </div>
+        <div class="ingredients">Ingredients: Mixed greens, feta cheese, olives, tomatoes, cucumber, olive oil</div>
+        <div class="card-footer">
+          <span class="price">150 EGP</span>
+          <button class="add-btn">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card" data-menu-category="Salads">
+      <div class="card-image">
+        <img src="https://www.joyfulhealthyeats.com/wp-content/uploads/2014/08/Asian-Chicken-Salad-with-Sesame-Dressing-web-6.jpg" alt="Asian Sesame Salad">
+        <span class="calories">300 Cal</span>
+      </div>
+      <div class="card-info">
+        <h3>Asian Sesame Chicken Salad</h3>
+        <p>Mixed greens with sliced chicken, sesame seeds, and ginger dressing.</p>
+        <div class="nutrition-info">
+          <div class="macro">Protein: 28g</div>
+          <div class="macro">Carbs: 15g</div>
+          <div class="macro">Fats: 14g</div>
+        </div>
+        <div class="ingredients">Ingredients: Mixed greens, chicken breast, sesame seeds, ginger, soy sauce, rice vinegar</div>
+        <div class="card-footer">
+          <span class="price">180 EGP</span>
+          <button class="add-btn">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card" data-menu-category="Salads">
+      <div class="card-image">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToki_bFG6DeGhmbEEZeM0EpSsOotytFU6ngQ&s" alt="Caprese Salad">
+        <span class="calories">220 Cal</span>
+      </div>
+      <div class="card-info">
+        <h3>Caprese Salad</h3>
+        <p>Fresh mozzarella, tomatoes, and basil with balsamic vinaigrette.</p>
+        <div class="nutrition-info">
+          <div class="macro">Protein: 12g</div>
+          <div class="macro">Carbs: 8g</div>
+          <div class="macro">Fats: 16g</div>
+        </div>
+        <div class="ingredients">Ingredients: Fresh mozzarella, tomatoes, basil, balsamic vinegar, olive oil</div>
+        <div class="card-footer">
+          <span class="price">140 EGP</span>
+          <button class="add-btn">+</button>
+        </div>
+      </div>
+    </div>
+
+     <!-- BAKERY SECTION -->
+    <div class="menu-category-header" data-menu-category="Bakery">🍞 BAKERY</div>
+
+    <div class="menu-card" data-menu-category="Bakery">
+      <div class="card-image">
+        <img src="https://www.modernfoodstories.com/wp-content/uploads/2025/06/Chicken-Caesar-Salad-5-blog-main.jpg" alt="Caesar Salad">
+        <span class="calories">320 Cal</span>
+      </div>
+      <div class="card-info">
+        <h3>Caesar Salad with Chicken</h3>
+        <p>Fresh romaine lettuce with grilled chicken, parmesan, and light Caesar dressing.</p>
+        <div class="nutrition-info">
+          <div class="macro">Protein: 32g</div>
+          <div class="macro">Carbs: 12g</div>
+          <div class="macro">Fats: 14g</div>
+        </div>
+        <div class="ingredients">Ingredients: Romaine lettuce, chicken breast, parmesan, croutons, Caesar dressing</div>
+        <div class="card-footer">
+          <span class="price">170 EGP</span>
+          <button class="add-btn">+</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- DESSERTS SECTION -->
+    <div class="menu-category-header" data-menu-category="Desserts">🍰 DESSERTS</div>
+
+    <div class="menu-card" data-menu-category="Desserts">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1585238341710-4b4e6db51910?w=500" alt="Yogurt Cheesecake">
         <span class="calories">240 Cal</span>
       </div>
       <div class="card-info">
-        <h3>Egyptian Red Lentil Soup</h3>
-        <p>Creamy red lentil soup with cumin, served with whole grain bread.</p>
+        <h3>Greek Yogurt Cheesecake</h3>
+        <p>Light and fluffy yogurt-based cheesecake with fresh berries.</p>
         <div class="nutrition-info">
-          <div class="macro">Protein: 12g</div>
-          <div class="macro">Carbs: 32g</div>
+          <div class="macro">Protein: 14g</div>
+          <div class="macro">Carbs: 28g</div>
           <div class="macro">Fats: 6g</div>
         </div>
-        <div class="ingredients">Ingredients: Red lentils, onions, garlic, cumin, vegetable broth, whole grain bread</div>
+        <div class="ingredients">Ingredients: Greek yogurt, honey, berries, graham cracker crust</div>
+        <div class="card-footer">
+          <span class="price">130 EGP</span>
+          <button class="add-btn">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card" data-menu-category="Desserts">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=500" alt="Chocolate Berries">
+        <span class="calories">180 Cal</span>
+      </div>
+      <div class="card-info">
+        <h3>Dark Chocolate & Berries</h3>
+        <p>Fresh mixed berries drizzled with dark chocolate and almonds.</p>
+        <div class="nutrition-info">
+          <div class="macro">Protein: 4g</div>
+          <div class="macro">Carbs: 22g</div>
+          <div class="macro">Fats: 10g</div>
+        </div>
+        <div class="ingredients">Ingredients: Mixed berries, dark chocolate, almonds, honey</div>
+        <div class="card-footer">
+          <span class="price">100 EGP</span>
+          <button class="add-btn">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card" data-menu-category="Desserts">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1599599810694-b5ac4dd62b29?w=500" alt="Fruit Salad">
+        <span class="calories">150 Cal</span>
+      </div>
+      <div class="card-info">
+        <h3>Fresh Fruit Salad</h3>
+        <p>Seasonal fresh fruits with a light honey-lime dressing.</p>
+        <div class="nutrition-info">
+          <div class="macro">Protein: 2g</div>
+          <div class="macro">Carbs: 35g</div>
+          <div class="macro">Fats: 1g</div>
+        </div>
+        <div class="ingredients">Ingredients: Mixed seasonal fruits, honey, lime juice, mint</div>
+        <div class="card-footer">
+          <span class="price">90 EGP</span>
+          <button class="add-btn">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card" data-menu-category="Desserts">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1585238341710-4b4e6db51910?w=500" alt="Protein Brownies">
+        <span class="calories">220 Cal</span>
+      </div>
+      <div class="card-info">
+        <h3>Protein Brownies</h3>
+        <p>Decadent brownie made with protein powder and dark chocolate.</p>
+        <div class="nutrition-info">
+          <div class="macro">Protein: 12g</div>
+          <div class="macro">Carbs: 24g</div>
+          <div class="macro">Fats: 10g</div>
+        </div>
+        <div class="ingredients">Ingredients: Protein powder, dark chocolate, oats, honey, eggs</div>
         <div class="card-footer">
           <span class="price">110 EGP</span>
           <button class="add-btn">+</button>
@@ -250,41 +424,215 @@
       </div>
     </div>
 
-    <div class="menu-card">
+    <!-- DRINKS SECTION -->
+    <div class="menu-category-header" data-menu-category="Cold Drinks">🥤 Iced Drinks</div>
+
+    <div class="menu-card" data-menu-category="Cold Drinks">
       <div class="card-image">
-        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500" alt="Sea Bass">
-        <span class="calories">390 Cal</span>
+        <img src="https://images.unsplash.com/photo-1590080876023-826bda3d5d3b?w=500" alt="Protein Shake">
+        <span class="calories">280 Cal</span>
       </div>
       <div class="card-info">
-        <h3>Grilled Sea Bass Mediterranean</h3>
-        <p>Fresh sea bass with herbs, lemon, and steamed seasonal vegetables.</p>
+        <h3>Vanilla Protein Shake</h3>
+        <p>Smooth protein shake with vanilla extract and almond milk.</p>
         <div class="nutrition-info">
-          <div class="macro">Protein: 38g</div>
-          <div class="macro">Carbs: 12g</div>
-          <div class="macro">Fats: 20g</div>
+          <div class="macro">Protein: 30g</div>
+          <div class="macro">Carbs: 20g</div>
+          <div class="macro">Fats: 6g</div>
         </div>
-        <div class="ingredients">Ingredients: Sea bass, Mediterranean herbs, lemon, olive oil, seasonal vegetables</div>
+        <div class="ingredients">Ingredients: Whey protein, almond milk, banana, vanilla, ice</div>
         <div class="card-footer">
-          <span class="price">320 EGP</span>
+          <span class="price">95 EGP</span>
           <button class="add-btn">+</button>
         </div>
       </div>
     </div>
 
-    <div class="menu-card">
+    <div class="menu-card" data-menu-category="Cold Drinks">
       <div class="card-image">
-        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500" alt="Molokhia">
-        <span class="calories">260 Cal</span>
+        <img src="https://images.unsplash.com/photo-1590080876023-826bda3d5d3b?w=500" alt="Green Smoothie">
+        <span class="calories">180 Cal</span>
       </div>
       <div class="card-info">
-        <h3>Molokhia with Lean Meat</h3>
-        <p>Traditional Egyptian molokhia with lean ground beef and white rice.</p>
+        <h3>Green Smoothie</h3>
+        <p>Fresh spinach, apple, ginger, and coconut milk blended.</p>
         <div class="nutrition-info">
-          <div class="macro">Protein: 24g</div>
-          <div class="macro">Carbs: 30g</div>
-          <div class="macro">Fats: 8g</div>
+          <div class="macro">Protein: 4g</div>
+          <div class="macro">Carbs: 32g</div>
+          <div class="macro">Fats: 4g</div>
         </div>
-        <div class="ingredients">Ingredients: Molokhia leaves, lean beef, garlic, coriander, olive oil, white rice</div>
+        <div class="ingredients">Ingredients: Spinach, apple, ginger, coconut milk, ice, lime</div>
+        <div class="card-footer">
+          <span class="price">85 EGP</span>
+          <button class="add-btn">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card" data-menu-category="Cold Drinks">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1600271886742-f049cd1f2c76?w=500" alt="Fresh Orange Juice">
+        <span class="calories">120 Cal</span>
+      </div>
+      <div class="card-info">
+        <h3>Fresh Orange Juice</h3>
+        <p>Freshly squeezed orange juice with pulp.</p>
+        <div class="nutrition-info">
+          <div class="macro">Protein: 2g</div>
+          <div class="macro">Carbs: 26g</div>
+          <div class="macro">Fats: 0g</div>
+        </div>
+        <div class="ingredients">Ingredients: Fresh oranges, ice</div>
+        <div class="card-footer">
+          <span class="price">65 EGP</span>
+          <button class="add-btn">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card" data-menu-category="Cold Drinks">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1590080876023-826bda3d5d3b?w=500" alt="Iced Green Tea">
+        <span class="calories">5 Cal</span>
+      </div>
+      <div class="card-info">
+        <h3>Iced Green Tea</h3>
+        <p>Refreshing cold-brewed green tea with lemon and honey.</p>
+        <div class="nutrition-info">
+          <div class="macro">Protein: 0g</div>
+          <div class="macro">Carbs: 8g</div>
+          <div class="macro">Fats: 0g</div>
+        </div>
+        <div class="ingredients">Ingredients: Green tea, lemon, honey, ice</div>
+        <div class="card-footer">
+          <span class="price">50 EGP</span>
+          <button class="add-btn">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card" data-menu-category="Cold Drinks">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1587318036519-35d228af01e8?w=500" alt="Almond Milk Latte">
+        <span class="calories">140 Cal</span>
+      </div>
+      <div class="card-info">
+        <h3>Almond Milk Latte</h3>
+        <p>Espresso with steamed almond milk and a hint of vanilla.</p>
+        <div class="nutrition-info">
+          <div class="macro">Protein: 4g</div>
+          <div class="macro">Carbs: 8g</div>
+          <div class="macro">Fats: 5g</div>
+        </div>
+        <div class="ingredients">Ingredients: Espresso, almond milk, vanilla, honey</div>
+        <div class="card-footer">
+          <span class="price">70 EGP</span>
+          <button class="add-btn">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card" data-menu-category="Cold Drinks">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1590080876023-826bda3d5d3b?w=500" alt="Berry Smoothie">
+        <span class="calories">200 Cal</span>
+      </div>
+      <div class="card-info">
+        <h3>Mixed Berry Smoothie</h3>
+        <p>Blended strawberries, blueberries, and raspberries with yogurt.</p>
+        <div class="nutrition-info">
+          <div class="macro">Protein: 8g</div>
+          <div class="macro">Carbs: 28g</div>
+          <div class="macro">Fats: 2g</div>
+        </div>
+        <div class="ingredients">Ingredients: Mixed berries, Greek yogurt, honey, ice</div>
+        <div class="card-footer">
+          <span class="price">90 EGP</span>
+          <button class="add-btn">+</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- SANDWICHES SECTION -->
+    <div class="menu-category-header" data-menu-category="Sandwiches">🥪 SANDWICHES</div>
+
+    <div class="menu-card" data-menu-category="Sandwiches">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1512837021199-5a9da22a3b26?w=500" alt="Turkey Cheddar Sandwich">
+        <span class="calories">420 Cal</span>
+      </div>
+      <div class="card-info">
+        <h3>Turkey Cheddar Sandwich</h3>
+        <p>Classic sliced turkey with sharp cheddar, lettuce, and tomato on whole wheat.</p>
+        <div class="nutrition-info">
+          <div class="macro">Protein: 34g</div>
+          <div class="macro">Carbs: 38g</div>
+          <div class="macro">Fats: 14g</div>
+        </div>
+        <div class="ingredients">Ingredients: Turkey, cheddar, lettuce, tomato, whole wheat bread</div>
+        <div class="card-footer">
+          <span class="price">190 EGP</span>
+          <button class="add-btn">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card" data-menu-category="Sandwiches">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=500" alt="Grilled Chicken Sandwich">
+        <span class="calories">390 Cal</span>
+      </div>
+      <div class="card-info">
+        <h3>Grilled Chicken Sandwich</h3>
+        <p>Juicy grilled chicken breast with avocado, lettuce, and tangy mustard mayo.</p>
+        <div class="nutrition-info">
+          <div class="macro">Protein: 32g</div>
+          <div class="macro">Carbs: 36g</div>
+          <div class="macro">Fats: 12g</div>
+        </div>
+        <div class="ingredients">Ingredients: Chicken, avocado, lettuce, whole wheat bun, mustard</div>
+        <div class="card-footer">
+          <span class="price">200 EGP</span>
+          <button class="add-btn">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card" data-menu-category="Sandwiches">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1566192326643-fdc4c8955c1b?w=500" alt="Pesto Roasted Turkey Sandwich">
+        <span class="calories">440 Cal</span>
+      </div>
+      <div class="card-info">
+        <h3>Pesto Roasted Turkey Sandwich</h3>
+        <p>Roasted turkey with basil pesto, spinach, and sun-dried tomato on focaccia.</p>
+        <div class="nutrition-info">
+          <div class="macro">Protein: 30g</div>
+          <div class="macro">Carbs: 40g</div>
+          <div class="macro">Fats: 18g</div>
+        </div>
+        <div class="ingredients">Ingredients: Turkey, pesto, spinach, sun-dried tomato, focaccia</div>
+        <div class="card-footer">
+          <span class="price">210 EGP</span>
+          <button class="add-btn">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card" data-menu-category="Sandwiches">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=500" alt="Turkey Avocado Sandwich">
+        <span class="calories">410 Cal</span>
+      </div>
+      <div class="card-info">
+        <h3>Turkey Avocado Sandwich</h3>
+        <p>Fresh turkey slices with creamy avocado, sprouts, and tomato on multigrain bread.</p>
+        <div class="nutrition-info">
+          <div class="macro">Protein: 28g</div>
+          <div class="macro">Carbs: 34g</div>
+          <div class="macro">Fats: 16g</div>
+        </div>
+        <div class="ingredients">Ingredients: Turkey, avocado, sprouts, tomato, multigrain bread</div>
         <div class="card-footer">
           <span class="price">195 EGP</span>
           <button class="add-btn">+</button>
@@ -292,23 +640,386 @@
       </div>
     </div>
 
-    <div class="menu-card">
+    <!-- MAKE YOUR OWN SECTION -->
+    <div class="menu-category-header" data-menu-category="Make Your Own">🛠️ MAKE YOUR OWN</div>
+
+    <div class="menu-card" data-menu-category="Make Your Own">
       <div class="card-image">
-        <img src="https://images.unsplash.com/photo-1568710846914-96b305d2aaeb?w=500" alt="Smoothie Bowl">
-        <span class="calories">300 Cal</span>
+        <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?w=500" alt="Build Your Own Sandwich">
+        <span class="calories">Custom</span>
       </div>
       <div class="card-info">
-        <h3>Pomegranate Protein Smoothie</h3>
-        <p>Refreshing pomegranate and Greek yogurt smoothie bowl with granola and berries.</p>
-        <div class="nutrition-info">
-          <div class="macro">Protein: 20g</div>
-          <div class="macro">Carbs: 38g</div>
-          <div class="macro">Fats: 8g</div>
-        </div>
-        <div class="ingredients">Ingredients: Pomegranate, Greek yogurt, berries, granola, honey, almonds</div>
-        <div class="card-footer">
-          <span class="price">155 EGP</span>
-          <button class="add-btn">+</button>
+        <div class="make-own-panel">
+          <div class="custom-choice-group">
+            <h3>Choose your meal type</h3>
+            <div class="meal-type-options">
+              <label><input type="radio" name="makeOwnMealType" value="Sandwich"> Sandwich</label>
+              <label><input type="radio" name="makeOwnMealType" value="Meal"> Meal</label>
+            </div>
+          </div>
+
+          <div id="sandwichOptions" class="custom-choice-group" style="display:none;">
+            <h3>Sandwich Customization</h3>
+
+            <div>
+              <h4>Choose Bread</h4>
+              <div class="bread-options">
+                <div class="bread-option selected" data-bread="Whole Wheat Bread" data-calories="220" data-protein="8" data-carbs="36" data-fats="4">
+                  <h4>Whole Wheat Bread</h4>
+                  <div class="bread-cal">220 Cal (fixed)</div>
+                  <div class="bread-macro">Protein: 8g | Carbs: 36g | Fats: 4g</div>
+                </div>
+                <div class="bread-option" data-bread="Multigrain Bread" data-calories="210" data-protein="7" data-carbs="34" data-fats="4">
+                  <h4>Multigrain Bread</h4>
+                  <div class="bread-cal">210 Cal (fixed)</div>
+                  <div class="bread-macro">Protein: 7g | Carbs: 34g | Fats: 4g</div>
+                </div>
+                <div class="bread-option" data-bread="Sourdough Bread" data-calories="230" data-protein="9" data-carbs="44" data-fats="4">
+                  <h4>Sourdough Bread</h4>
+                  <div class="bread-cal">230 Cal (fixed)</div>
+                  <div class="bread-macro">Protein: 9g | Carbs: 44g | Fats: 4g</div>
+                </div>
+              </div>
+            </div>
+
+            <h4>Proteins</h4>
+            <div class="proteins">
+              <div class="custom-option-row" data-ingredient="Grilled Chicken" data-cal-per-gram="1.65" data-protein-per-gram="0.31" data-carbs-per-gram="0.00" data-fat-per-gram="0.04" data-default-grams="50">
+                <div>
+                  <label>Grilled Chicken</label>
+                  <div class="bread-cal">165 Cal per 100g</div>
+                </div>
+                <div>
+                  <input type="number" class="ingredient-input ingredient-grams protein-grams" min="50" step="50" value="50" disabled>
+                  <div class="custom-value">Calories: <span class="calculated-calories">0</span> | Protein: <span class="calculated-protein">0</span>g | Carbs: <span class="calculated-carbs">0</span>g | Fats: <span class="calculated-fats">0</span>g</div>
+                </div>
+              </div>
+
+              <div class="custom-option-row" data-ingredient="Turkey" data-cal-per-gram="1.35" data-protein-per-gram="0.29" data-carbs-per-gram="0.00" data-fat-per-gram="0.02" data-default-grams="50">
+                <div>
+                  <label>Turkey</label>
+                  <div class="bread-cal">135 Cal per 100g</div>
+                </div>
+                <div>
+                  <input type="number" class="ingredient-input ingredient-grams protein-grams" min="50" step="50" value="50" disabled>
+                  <div class="custom-value">Calories: <span class="calculated-calories">0</span> | Protein: <span class="calculated-protein">0</span>g | Carbs: <span class="calculated-carbs">0</span>g | Fats: <span class="calculated-fats">0</span>g</div>
+                </div>
+              </div>
+
+              <div class="custom-option-row" data-ingredient="Roasted Chicken" data-cal-per-gram="1.70" data-protein-per-gram="0.32" data-carbs-per-gram="0.00" data-fat-per-gram="0.05" data-default-grams="50">
+                <div>
+                  <label>Roasted Chicken</label>
+                  <div class="bread-cal">170 Cal per 100g</div>
+                </div>
+                <div>
+                  <input type="number" class="ingredient-input ingredient-grams protein-grams" min="50" step="50" value="50" disabled>
+                  <div class="custom-value">Calories: <span class="calculated-calories">0</span> | Protein: <span class="calculated-protein">0</span>g | Carbs: <span class="calculated-carbs">0</span>g | Fats: <span class="calculated-fats">0</span>g</div>
+                </div>
+              </div>
+            </div>
+
+            <h4>Cheeses</h4>
+            <div class="cheeses">
+              <div class="custom-option-row" data-ingredient="Mozzarella Cheese" data-cal-per-gram="2.80" data-protein-per-gram="0.22" data-carbs-per-gram="0.02" data-fat-per-gram="0.22" data-default-grams="0">
+                <div>
+                  <label>Mozzarella Cheese</label>
+                  <div class="bread-cal">280 Cal per 100g</div>
+                </div>
+                <div>
+                  <input type="number" class="ingredient-input ingredient-grams" min="0" step="10" value="0" disabled>
+                  <div class="custom-value">Calories: <span class="calculated-calories">0</span> | Protein: <span class="calculated-protein">0</span>g | Carbs: <span class="calculated-carbs">0</span>g | Fats: <span class="calculated-fats">0</span>g</div>
+                </div>
+              </div>
+
+              <div class="custom-option-row" data-ingredient="American Cheese" data-cal-per-gram="2.50" data-protein-per-gram="0.18" data-carbs-per-gram="0.02" data-fat-per-gram="0.20" data-default-grams="30">
+                <div>
+                  <label>American Cheese</label>
+                  <div class="bread-cal">250 Cal per 100g</div>
+                </div>
+                <div>
+                  <input type="number" class="ingredient-input ingredient-grams" min="10" step="10" value="30" disabled>
+                  <div class="custom-value">Calories: <span class="calculated-calories">0</span> | Protein: <span class="calculated-protein">0</span>g | Carbs: <span class="calculated-carbs">0</span>g | Fats: <span class="calculated-fats">0</span>g</div>
+                </div>
+              </div>
+
+              <div class="custom-option-row" data-ingredient="Cheddar Cheese" data-cal-per-gram="3.00" data-protein-per-gram="0.25" data-carbs-per-gram="0.02" data-fat-per-gram="0.26" data-default-grams="30">
+                <div>
+                  <label>Cheddar Cheese</label>
+                  <div class="bread-cal">300 Cal per 100g</div>
+                </div>
+                <div>
+                  <input type="number" class="ingredient-input ingredient-grams" min="10" step="10" value="30" disabled>
+                  <div class="custom-value">Calories: <span class="calculated-calories">0</span> | Protein: <span class="calculated-protein">0</span>g | Carbs: <span class="calculated-carbs">0</span>g | Fats: <span class="calculated-fats">0</span>g</div>
+                </div>
+              </div>
+            </div>
+
+            <h4>Vegetables</h4>
+            <div class="veggies">
+              <div class="custom-option-row" data-ingredient="Lettuce" data-cal-per-gram="0.15" data-protein-per-gram="0.015" data-carbs-per-gram="0.02" data-fat-per-gram="0.001" data-default-grams="30">
+                <div>
+                  <label>Lettuce</label>
+                  <div class="bread-cal">15 Cal per 100g</div>
+                </div>
+                <div>
+                  <input type="number" class="ingredient-input ingredient-grams" min="10" step="10" value="30" disabled>
+                  <div class="custom-value">Calories: <span class="calculated-calories">0</span> | Protein: <span class="calculated-protein">0</span>g | Carbs: <span class="calculated-carbs">0</span>g | Fats: <span class="calculated-fats">0</span>g</div>
+                </div>
+              </div>
+
+              <div class="custom-option-row" data-ingredient="Tomato" data-cal-per-gram="0.18" data-protein-per-gram="0.009" data-carbs-per-gram="0.04" data-fat-per-gram="0.002" data-default-grams="30">
+                <div>
+                  <label>Tomato</label>
+                  <div class="bread-cal">18 Cal per 100g</div>
+                </div>
+                <div>
+                  <input type="number" class="ingredient-input ingredient-grams" min="10" step="10" value="30" disabled>
+                  <div class="custom-value">Calories: <span class="calculated-calories">0</span> | Protein: <span class="calculated-protein">0</span>g | Carbs: <span class="calculated-carbs">0</span>g | Fats: <span class="calculated-fats">0</span>g</div>
+                </div>
+              </div>
+
+              <div class="custom-option-row" data-ingredient="Cucumber" data-cal-per-gram="0.16" data-protein-per-gram="0.007" data-carbs-per-gram="0.037" data-fat-per-gram="0.001" data-default-grams="30">
+                <div>
+                  <label>Cucumber</label>
+                  <div class="bread-cal">16 Cal per 100g</div>
+                </div>
+                <div>
+                  <input type="number" class="ingredient-input ingredient-grams" min="10" step="10" value="30" disabled>
+                  <div class="custom-value">Calories: <span class="calculated-calories">0</span> | Protein: <span class="calculated-protein">0</span>g | Carbs: <span class="calculated-carbs">0</span>g | Fats: <span class="calculated-fats">0</span>g</div>
+                </div>
+              </div>
+
+              <div class="custom-option-row" data-ingredient="Onion" data-cal-per-gram="0.40" data-protein-per-gram="0.01" data-carbs-per-gram="0.09" data-fat-per-gram="0.001" data-default-grams="20">
+                <div>
+                  <label>Onion</label>
+                  <div class="bread-cal">40 Cal per 100g</div>
+                </div>
+                <div>
+                  <input type="number" class="ingredient-input ingredient-grams" min="10" step="10" value="20" disabled>
+                  <div class="custom-value">Calories: <span class="calculated-calories">0</span> | Protein: <span class="calculated-protein">0</span>g | Carbs: <span class="calculated-carbs">0</span>g | Fats: <span class="calculated-fats">0</span>g</div>
+                </div>
+              </div>
+            </div>
+
+            <h4>Sauces</h4>
+            <div class="sauces">
+              <div class="custom-option-row" data-ingredient="Light Mayo" data-cal-per-gram="1.20" data-protein-per-gram="0.00" data-carbs-per-gram="0.01" data-fat-per-gram="0.11" data-default-grams="10">
+                <div>
+                  <label>Light Mayo</label>
+                  <div class="bread-cal">120 Cal per 100g</div>
+                </div>
+                <div>
+                  <input type="number" class="ingredient-input ingredient-grams" min="5" step="5" value="10" disabled>
+                  <div class="custom-value">Calories: <span class="calculated-calories">0</span> | Protein: <span class="calculated-protein">0</span>g | Carbs: <span class="calculated-carbs">0</span>g | Fats: <span class="calculated-fats">0</span>g</div>
+                </div>
+              </div>
+
+              <div class="custom-option-row" data-ingredient="Mustard" data-cal-per-gram="0.66" data-protein-per-gram="0.02" data-carbs-per-gram="0.05" data-fat-per-gram="0.03" data-default-grams="10">
+                <div>
+                  <label>Mustard</label>
+                  <div class="bread-cal">66 Cal per 100g</div>
+                </div>
+                <div>
+                  <input type="number" class="ingredient-input ingredient-grams" min="5" step="5" value="10" disabled>
+                  <div class="custom-value">Calories: <span class="calculated-calories">0</span> | Protein: <span class="calculated-protein">0</span>g | Carbs: <span class="calculated-carbs">0</span>g | Fats: <span class="calculated-fats">0</span>g</div>
+                </div>
+              </div>
+
+              <div class="custom-option-row" data-ingredient="Yogurt Dressing" data-cal-per-gram="0.60" data-protein-per-gram="0.02" data-carbs-per-gram="0.06" data-fat-per-gram="0.03" data-default-grams="10">
+                <div>
+                  <label>Yogurt Dressing</label>
+                  <div class="bread-cal">60 Cal per 100g</div>
+                </div>
+                <div>
+                  <input type="number" class="ingredient-input ingredient-grams" min="5" step="5" value="10" disabled>
+                  <div class="custom-value">Calories: <span class="calculated-calories">0</span> | Protein: <span class="calculated-protein">0</span>g | Carbs: <span class="calculated-carbs">0</span>g | Fats: <span class="calculated-fats">0</span>g</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="custom-choice-group" style="margin-top:12px;">
+              <h4>Total Nutrition</h4>
+              <div class="custom-value">Total Calories: <span id="total-calories">0</span> | Protein: <span id="total-protein">0</span>g | Carbs: <span id="total-carbs">0</span>g | Fats: <span id="total-fats">0</span>g</div>
+            </div>
+          </div>
+
+          <div id="mealOptions" class="custom-choice-group" style="display:none;">
+            <h3>Meal Customization</h3>
+
+            <h4>Proteins</h4>
+            <div class="proteins">
+              <div class="custom-option-row" data-ingredient="Grilled Chicken" data-cal-per-gram="1.65" data-protein-per-gram="0.31" data-carbs-per-gram="0.00" data-fat-per-gram="0.04" data-default-grams="50">
+                <div>
+                  <label>Grilled Chicken</label>
+                  <div class="bread-cal">165 Cal per 100g</div>
+                </div>
+                <div>
+                  <input type="number" class="ingredient-input ingredient-grams protein-grams" min="50" step="50" value="50" disabled>
+                  <div class="custom-value">Calories: <span class="calculated-calories">0</span> | Protein: <span class="calculated-protein">0</span>g | Carbs: <span class="calculated-carbs">0</span>g | Fats: <span class="calculated-fats">0</span>g</div>
+                </div>
+              </div>
+
+              <div class="custom-option-row" data-ingredient="Turkey" data-cal-per-gram="1.35" data-protein-per-gram="0.29" data-carbs-per-gram="0.00" data-fat-per-gram="0.02" data-default-grams="50">
+                <div>
+                  <label>Turkey</label>
+                  <div class="bread-cal">135 Cal per 100g</div>
+                </div>
+                <div>
+                  <input type="number" class="ingredient-input ingredient-grams protein-grams" min="50" step="50" value="50" disabled>
+                  <div class="custom-value">Calories: <span class="calculated-calories">0</span> | Protein: <span class="calculated-protein">0</span>g | Carbs: <span class="calculated-carbs">0</span>g | Fats: <span class="calculated-fats">0</span>g</div>
+                </div>
+              </div>
+
+              <div class="custom-option-row" data-ingredient="Roasted Chicken" data-cal-per-gram="1.70" data-protein-per-gram="0.32" data-carbs-per-gram="0.00" data-fat-per-gram="0.05" data-default-grams="50">
+                <div>
+                  <label>Roasted Chicken</label>
+                  <div class="bread-cal">170 Cal per 100g</div>
+                </div>
+                <div>
+                  <input type="number" class="ingredient-input ingredient-grams protein-grams" min="50" step="50" value="50" disabled>
+                  <div class="custom-value">Calories: <span class="calculated-calories">0</span> | Protein: <span class="calculated-protein">0</span>g | Carbs: <span class="calculated-carbs">0</span>g | Fats: <span class="calculated-fats">0</span>g</div>
+                </div>
+              </div>
+
+              <div class="custom-option-row" data-ingredient="Salmon" data-cal-per-gram="2.08" data-protein-per-gram="0.20" data-carbs-per-gram="0.00" data-fat-per-gram="0.13" data-default-grams="0">
+                <div>
+                  <label>Salmon</label>
+                  <div class="bread-cal">208 Cal per 100g</div>
+                </div>
+                <div>
+                  <input type="number" class="ingredient-input ingredient-grams protein-grams" min="0" step="50" value="0" disabled>
+                  <div class="custom-value">Calories: <span class="calculated-calories">0</span> | Protein: <span class="calculated-protein">0</span>g | Carbs: <span class="calculated-carbs">0</span>g | Fats: <span class="calculated-fats">0</span>g</div>
+                </div>
+              </div>
+            </div>
+
+            <h4>Carbohydrates</h4>
+            <div class="carbs">
+              <div class="custom-option-row" data-ingredient="Rice" data-cal-per-gram="1.30" data-protein-per-gram="0.024" data-carbs-per-gram="0.28" data-fat-per-gram="0.003" data-default-grams="150">
+                <div>
+                  <label>Rice (cooked)</label>
+                  <div class="bread-cal">130 Cal per 100g</div>
+                </div>
+                <div>
+                  <input type="number" class="ingredient-input ingredient-grams" min="50" step="50" value="150" disabled>
+                  <div class="custom-value">Calories: <span class="calculated-calories">0</span> | Protein: <span class="calculated-protein">0</span>g | Carbs: <span class="calculated-carbs">0</span>g | Fats: <span class="calculated-fats">0</span>g</div>
+                </div>
+              </div>
+
+              <div class="custom-option-row" data-ingredient="Pasta" data-cal-per-gram="1.31" data-protein-per-gram="0.05" data-carbs-per-gram="0.25" data-fat-per-gram="0.02" data-default-grams="150">
+                <div>
+                  <label>Pasta (cooked)</label>
+                  <div class="bread-cal">131 Cal per 100g</div>
+                </div>
+                <div>
+                  <input type="number" class="ingredient-input ingredient-grams" min="50" step="50" value="150" disabled>
+                  <div class="custom-value">Calories: <span class="calculated-calories">0</span> | Protein: <span class="calculated-protein">0</span>g | Carbs: <span class="calculated-carbs">0</span>g | Fats: <span class="calculated-fats">0</span>g</div>
+                </div>
+              </div>
+
+              <div class="custom-option-row" data-ingredient="Potatoes" data-cal-per-gram="0.77" data-protein-per-gram="0.02" data-carbs-per-gram="0.17" data-fat-per-gram="0.001" data-default-grams="150">
+                <div>
+                  <label>Potatoes</label>
+                  <div class="bread-cal">77 Cal per 100g</div>
+                </div>
+                <div>
+                  <input type="number" class="ingredient-input ingredient-grams" min="50" step="50" value="150" disabled>
+                  <div class="custom-value">Calories: <span class="calculated-calories">0</span> | Protein: <span class="calculated-protein">0</span>g | Carbs: <span class="calculated-carbs">0</span>g | Fats: <span class="calculated-fats">0</span>g</div>
+                </div>
+              </div>
+
+              <div class="custom-option-row" data-ingredient="Sweet Potato" data-cal-per-gram="0.86" data-protein-per-gram="0.016" data-carbs-per-gram="0.20" data-fat-per-gram="0.001" data-default-grams="150">
+                <div>
+                  <label>Sweet Potato</label>
+                  <div class="bread-cal">86 Cal per 100g</div>
+                </div>
+                <div>
+                  <input type="number" class="ingredient-input ingredient-grams" min="50" step="50" value="150" disabled>
+                  <div class="custom-value">Calories: <span class="calculated-calories">0</span> | Protein: <span class="calculated-protein">0</span>g | Carbs: <span class="calculated-carbs">0</span>g | Fats: <span class="calculated-fats">0</span>g</div>
+                </div>
+              </div>
+            </div>
+
+            <h4>Vegetables</h4>
+            <div class="veggies-meal">
+              <div class="custom-option-row" data-ingredient="Lettuce" data-cal-per-gram="0.15" data-protein-per-gram="0.015" data-carbs-per-gram="0.02" data-fat-per-gram="0.001" data-default-grams="30">
+                <div>
+                  <label>Lettuce</label>
+                  <div class="bread-cal">15 Cal per 100g</div>
+                </div>
+                <div>
+                  <input type="number" class="ingredient-input ingredient-grams" min="10" step="10" value="30" disabled>
+                  <div class="custom-value">Calories: <span class="calculated-calories">0</span> | Protein: <span class="calculated-protein">0</span>g | Carbs: <span class="calculated-carbs">0</span>g | Fats: <span class="calculated-fats">0</span>g</div>
+                </div>
+              </div>
+
+              <div class="custom-option-row" data-ingredient="Tomato" data-cal-per-gram="0.18" data-protein-per-gram="0.009" data-carbs-per-gram="0.04" data-fat-per-gram="0.002" data-default-grams="30">
+                <div>
+                  <label>Tomato</label>
+                  <div class="bread-cal">18 Cal per 100g</div>
+                </div>
+                <div>
+                  <input type="number" class="ingredient-input ingredient-grams" min="10" step="10" value="30" disabled>
+                  <div class="custom-value">Calories: <span class="calculated-calories">0</span> | Protein: <span class="calculated-protein">0</span>g | Carbs: <span class="calculated-carbs">0</span>g | Fats: <span class="calculated-fats">0</span>g</div>
+                </div>
+              </div>
+
+              <div class="custom-option-row" data-ingredient="Cucumber" data-cal-per-gram="0.16" data-protein-per-gram="0.007" data-carbs-per-gram="0.037" data-fat-per-gram="0.001" data-default-grams="30">
+                <div>
+                  <label>Cucumber</label>
+                  <div class="bread-cal">16 Cal per 100g</div>
+                </div>
+                <div>
+                  <input type="number" class="ingredient-input ingredient-grams" min="10" step="10" value="30" disabled>
+                  <div class="custom-value">Calories: <span class="calculated-calories">0</span> | Protein: <span class="calculated-protein">0</span>g | Carbs: <span class="calculated-carbs">0</span>g | Fats: <span class="calculated-fats">0</span>g</div>
+                </div>
+              </div>
+
+              <div class="custom-option-row" data-ingredient="Broccoli" data-cal-per-gram="0.34" data-protein-per-gram="0.028" data-carbs-per-gram="0.07" data-fat-per-gram="0.004" data-default-grams="50">
+                <div>
+                  <label>Broccoli</label>
+                  <div class="bread-cal">34 Cal per 100g</div>
+                </div>
+                <div>
+                  <input type="number" class="ingredient-input ingredient-grams" min="10" step="10" value="50" disabled>
+                  <div class="custom-value">Calories: <span class="calculated-calories">0</span> | Protein: <span class="calculated-protein">0</span>g | Carbs: <span class="calculated-carbs">0</span>g | Fats: <span class="calculated-fats">0</span>g</div>
+                </div>
+              </div>
+            </div>
+
+            <h4>Sauces</h4>
+            <div class="sauces-meal">
+              <div class="custom-option-row" data-ingredient="Light Mayo" data-cal-per-gram="1.20" data-protein-per-gram="0.00" data-carbs-per-gram="0.01" data-fat-per-gram="0.11" data-default-grams="10">
+                <div>
+                  <label>Light Mayo</label>
+                  <div class="bread-cal">120 Cal per 100g</div>
+                </div>
+                <div>
+                  <input type="number" class="ingredient-input ingredient-grams" min="5" step="5" value="10" disabled>
+                  <div class="custom-value">Calories: <span class="calculated-calories">0</span> | Protein: <span class="calculated-protein">0</span>g | Carbs: <span class="calculated-carbs">0</span>g | Fats: <span class="calculated-fats">0</span>g</div>
+                </div>
+              </div>
+
+              <div class="custom-option-row" data-ingredient="Mustard" data-cal-per-gram="0.66" data-protein-per-gram="0.02" data-carbs-per-gram="0.05" data-fat-per-gram="0.03" data-default-grams="10">
+                <div>
+                  <label>Mustard</label>
+                  <div class="bread-cal">66 Cal per 100g</div>
+                </div>
+                <div>
+                  <input type="number" class="ingredient-input ingredient-grams" min="5" step="5" value="10" disabled>
+                  <div class="custom-value">Calories: <span class="calculated-calories">0</span> | Protein: <span class="calculated-protein">0</span>g | Carbs: <span class="calculated-carbs">0</span>g | Fats: <span class="calculated-fats">0</span>g</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="customSummary" class="custom-choice-group" style="margin-top:12px;">
+            <h3>Your Custom Meal</h3>
+            <div id="selectedIngredientsList">No ingredients selected</div>
+            <div class="custom-value">Final Calories: <span id="final-calories">0</span> | Protein: <span id="final-protein">0</span>g | Carbs: <span id="final-carbs">0</span>g | Fats: <span id="final-fats">0</span>g</div>
+          </div>
+          <button type="button" id="addCustomBuildBtn" class="add-btn">+</button>
+
         </div>
       </div>
     </div>
@@ -338,41 +1049,454 @@
   </div>
 </div>
 
-<!-- FOOTER -->
 <footer class="footer">
   <div class="footer-content">
     <div class="footer-section">
-      <h3>Better Health Way</h3>
-      <p>Premium personalized dining experience</p>
+      <h3>Breath Cafe & Restaurant</h3>
+      <p>Better Health Way</p>
     </div>
-    <div class="footer-section">
-      <h4>Quick Links</h4>
-      <ul>
-        <li><a href="HOME.html">Home Page</a></li>
-        <li><a href="Nutrition.html">Nutrition Index</a></li>
-        <li><a href="Menu.html">Menu</a></li>
-        <li><a href="about.html">About</a></li>
-      </ul>
-    </div>
+
     <div class="footer-section">
       <h4>Contact</h4>
-      <p>Email: reservations@bhw.com</p>
-      <p>Phone: +971-4-XXX-XXXX</p>
-      <p>Hours: Open Daily 11AM-11PM</p>
+      <li><a href="mailto:breathcaferestaurant@gmail.com">Email Us</a></li>
+      <p>Phone: +20 1111 940 967</p>
+      <p>Hours: Open Daily 7AM-1AM</p>
     </div>
     <div class="footer-section">
       <h4>Follow Us</h4>
       <div class="social-links">
-        <a href="#">Facebook</a> | 
-        <a href="#">Instagram</a> | 
+        <a href="https://www.facebook.com/share/1CRgSjJYHR/">Facebook</a> | 
+        <a href="https://www.instagram.com/breath_cafe.restaurant?igsh=MW13MGFoYXNiMWhpbw==">Instagram</a> | 
         <a href="#">Twitter</a>
       </div>
     </div>
   </div>
   <div class="footer-bottom">
-    <p>&copy; 2026 Better Health Way Restaurant. All rights reserved.</p>
+    <p>&copy; 2026 Breath Cafe & Restaurant. All rights reserved.</p>
   </div>
 </footer>
+
+
+<script>
+  function showCategory(category) {
+    document.querySelectorAll('.category-filter-btn').forEach(btn => {
+      btn.classList.toggle('active', btn.dataset.category === category);
+    });
+
+    document.querySelectorAll('[data-menu-category]').forEach(el => {
+      el.style.display = el.dataset.menuCategory === category ? 'block' : 'none';
+    });
+  }
+
+  function updateSandwichOptions() {
+    const sandwichOptions = document.getElementById('sandwichOptions');
+    const mealOptions = document.getElementById('mealOptions');
+    const mealType = document.querySelector('input[name="makeOwnMealType"]:checked');
+    if (!sandwichOptions) return;
+    if (mealType && mealType.value === 'Sandwich') {
+      sandwichOptions.style.display = 'block';
+      if (mealOptions) mealOptions.style.display = 'none';
+    } else if (mealType && mealType.value === 'Meal') {
+      sandwichOptions.style.display = 'none';
+      if (mealOptions) mealOptions.style.display = 'block';
+    } else {
+      sandwichOptions.style.display = 'none';
+      if (mealOptions) mealOptions.style.display = 'none';
+    }
+    // recalculate totals when switching
+    calculateTotals();
+    updateSummary();
+  }
+
+  function updateIngredientNutrition(input) {
+    const row = input.closest('.custom-option-row');
+    if (!row) return;
+    
+    const calPerGram = parseFloat(row.dataset.calPerGram || '0');
+    const proteinPerGram = parseFloat(row.dataset.proteinPerGram || '0');
+    const carbsPerGram = parseFloat(row.dataset.carbsPerGram || '0');
+    const fatPerGram = parseFloat(row.dataset.fatPerGram || '0');
+    
+    let grams = parseFloat(input.value) || 0;
+    const step = parseFloat(input.step) || 10;
+    grams = Math.max(0, Math.round(grams / step) * step);
+    input.value = grams;
+
+    // Calculate nutrition values with proper rounding
+    const calories = Math.round(calPerGram * grams);
+    const protein = Math.round(proteinPerGram * grams * 100) / 100;
+    const carbs = Math.round(carbsPerGram * grams * 100) / 100;
+    const fats = Math.round(fatPerGram * grams * 100) / 100;
+
+    row.classList.toggle('selected', grams > 0);
+    row.dataset.selected = grams > 0 ? 'true' : 'false';
+    
+    // Store calculated values in data attributes for later use
+    row.dataset.calculatedCals = calories;
+    row.dataset.calculatedProtein = protein;
+    row.dataset.calculatedCarbs = carbs;
+    row.dataset.calculatedFats = fats;
+
+    const caloriesSpan = row.querySelector('.calculated-calories');
+    const proteinSpan = row.querySelector('.calculated-protein');
+    const carbsSpan = row.querySelector('.calculated-carbs');
+    const fatsSpan = row.querySelector('.calculated-fats');
+
+    if (caloriesSpan) caloriesSpan.textContent = calories;
+    if (proteinSpan) proteinSpan.textContent = protein.toFixed(2);
+    if (carbsSpan) carbsSpan.textContent = carbs.toFixed(2);
+    if (fatsSpan) fatsSpan.textContent = fats.toFixed(2);
+  }
+
+  function calculateTotals() {
+    let totalCal = 0;
+    let totalProtein = 0;
+    let totalCarbs = 0;
+    let totalFats = 0;
+
+    // Add bread nutrition (sandwich only)
+    const selectedBread = document.querySelector('.bread-option.selected');
+    if (selectedBread) {
+      totalCal += parseFloat(selectedBread.dataset.calories || 0);
+      totalProtein += parseFloat(selectedBread.dataset.protein || 0);
+      totalCarbs += parseFloat(selectedBread.dataset.carbs || 0);
+      totalFats += parseFloat(selectedBread.dataset.fats || 0);
+    }
+
+    // Add all selected ingredient nutrition
+    document.querySelectorAll('.custom-option-row').forEach(row => {
+      if (row.offsetParent === null) return; // skip hidden rows
+      const input = row.querySelector('.ingredient-grams');
+      if (!input) return;
+      
+      const grams = parseFloat(input.value) || 0;
+      if (grams <= 0) return;
+      
+      // Use the pre-calculated values stored in data attributes
+      const cals = parseFloat(row.dataset.calculatedCals || 0);
+      const protein = parseFloat(row.dataset.calculatedProtein || 0);
+      const carbs = parseFloat(row.dataset.calculatedCarbs || 0);
+      const fats = parseFloat(row.dataset.calculatedFats || 0);
+      
+      totalCal += cals;
+      totalProtein += protein;
+      totalCarbs += carbs;
+      totalFats += fats;
+    });
+
+    const elCal = document.getElementById('total-calories');
+    const elP = document.getElementById('total-protein');
+    const elC = document.getElementById('total-carbs');
+    const elF = document.getElementById('total-fats');
+    
+    if (elCal) elCal.textContent = Math.round(totalCal);
+    if (elP) elP.textContent = (Math.round(totalProtein * 100) / 100).toFixed(2);
+    if (elC) elC.textContent = (Math.round(totalCarbs * 100) / 100).toFixed(2);
+    if (elF) elF.textContent = (Math.round(totalFats * 100) / 100).toFixed(2);
+  }
+
+    // Initialize accordion sections inside a container (hide bodies, add arrows)
+    function initAccordion(containerId) {
+      const container = document.getElementById(containerId);
+      if (!container) return;
+      const headers = container.querySelectorAll('h4');
+      headers.forEach(h => {
+        const body = h.nextElementSibling;
+        if (!body) return;
+        body.style.display = 'none';
+        h.style.cursor = 'pointer';
+        const arrow = document.createElement('span');
+        arrow.className = 'accordion-arrow';
+        arrow.textContent = ' ▸';
+        h.appendChild(arrow);
+        h.addEventListener('click', (e) => {
+          // prevent toggling when clicking controls inside header
+          if (e.target.closest('button')) return;
+          const expanded = body.style.display === 'block';
+          body.style.display = expanded ? 'none' : 'block';
+          arrow.textContent = expanded ? ' ▸' : ' ▾';
+        });
+      });
+    }
+
+    function addQuantityControls() {
+      document.querySelectorAll('.custom-option-row').forEach(row => {
+        const input = row.querySelector('.ingredient-grams');
+        if (!input) return;
+        const step = parseInt(input.step) || 10;
+        input.step = step;
+        input.min = 0;
+        input.readOnly = true;
+
+        const wrapper = document.createElement('div');
+        wrapper.style.display = 'inline-flex';
+        wrapper.style.alignItems = 'center';
+        wrapper.style.gap = '6px';
+
+        const minus = document.createElement('button');
+        minus.type = 'button';
+        minus.className = 'qty-btn qty-minus';
+        minus.textContent = '-';
+        minus.title = 'Decrease quantity';
+
+        const plus = document.createElement('button');
+        plus.type = 'button';
+        plus.className = 'qty-btn qty-plus';
+        plus.textContent = '+';
+        plus.title = 'Increase quantity';
+
+        input.parentNode.insertBefore(wrapper, input);
+        wrapper.appendChild(minus);
+        wrapper.appendChild(input);
+        wrapper.appendChild(plus);
+
+        minus.addEventListener('click', function(e) {
+          e.stopPropagation();
+          const currentValue = parseInt(input.value) || 0;
+          const newValue = Math.max(0, currentValue - step);
+          input.value = newValue;
+          if (newValue <= 0) {
+            row.classList.remove('selected');
+            row.dataset.selected = 'false';
+          } else {
+            row.classList.add('selected');
+            row.dataset.selected = 'true';
+            input.disabled = false;
+          }
+          updateIngredientNutrition(input);
+          calculateTotals();
+          updateSummary();
+        });
+
+        plus.addEventListener('click', function(e) {
+          e.stopPropagation();
+          const currentValue = parseInt(input.value) || 0;
+          const newValue = currentValue + step;
+          input.value = newValue;
+          if (newValue > 0) {
+            row.classList.add('selected');
+            row.dataset.selected = 'true';
+            input.disabled = false;
+          }
+          updateIngredientNutrition(input);
+          calculateTotals();
+          updateSummary();
+        });
+
+      });
+    }
+
+    function addCustomBuildToCart(type) {
+      const panel = document.getElementById(type === 'Sandwich' ? 'sandwichOptions' : 'mealOptions');
+      if (!panel) return;
+      const selectedDetails = [];
+      let totalCalories = 0;
+      let totalProtein = 0;
+      let totalCarbs = 0;
+      let totalFats = 0;
+
+      if (type === 'Sandwich') {
+        const selectedBread = document.querySelector('.bread-option.selected');
+        if (selectedBread) {
+          selectedDetails.push(`${selectedBread.dataset.bread} (bread)`);
+          totalCalories += Math.round(parseFloat(selectedBread.dataset.calories || '0'));
+          totalProtein += parseFloat(selectedBread.dataset.protein || '0');
+          totalCarbs += parseFloat(selectedBread.dataset.carbs || '0');
+          totalFats += parseFloat(selectedBread.dataset.fats || '0');
+        }
+      }
+
+      panel.querySelectorAll('.custom-option-row').forEach(row => {
+        if (row.offsetParent === null) return; // skip hidden rows
+        const input = row.querySelector('.ingredient-grams');
+        if (!input) return;
+        const grams = parseInt(input.value) || 0;
+        if (grams <= 0) return;
+        
+        const name = row.dataset.ingredient || (row.querySelector('label')?.textContent || '').trim();
+        
+        // Use the pre-calculated values from data attributes
+        const calories = Math.round(parseFloat(row.dataset.calculatedCals || '0'));
+        const protein = parseFloat(row.dataset.calculatedProtein || '0');
+        const carbs = parseFloat(row.dataset.calculatedCarbs || '0');
+        const fats = parseFloat(row.dataset.calculatedFats || '0');
+        
+        selectedDetails.push(`${name} — ${grams}g`);
+        totalCalories += calories;
+        totalProtein += protein;
+        totalCarbs += carbs;
+        totalFats += fats;
+      });
+
+      if (selectedDetails.length === 0) {
+        showNotification(`Add ingredients before adding a custom ${type.toLowerCase()} to cart`);
+        return;
+      }
+
+      addCustomItemToCart({
+        name: `Custom ${type}`,
+        price: 0,
+        quantity: 1,
+        details: selectedDetails,
+        nutrients: {
+          calories: Math.round(totalCalories),
+          protein: Math.round(totalProtein * 100) / 100,
+          carbs: Math.round(totalCarbs * 100) / 100,
+          fats: Math.round(totalFats * 100) / 100
+        }
+      });
+    }
+
+    // Update the summary block with selected ingredients and totals
+    function updateSummary() {
+      // ensure totals are current
+      calculateTotals();
+      const listEl = document.getElementById('selectedIngredientsList');
+      const finalCalEl = document.getElementById('final-calories');
+      const finalPel = document.getElementById('final-protein');
+      const finalCel = document.getElementById('final-carbs');
+      const finalFel = document.getElementById('final-fats');
+
+      const totalCal = document.getElementById('total-calories')?.textContent || '0';
+      const totalP = document.getElementById('total-protein')?.textContent || '0';
+      const totalC = document.getElementById('total-carbs')?.textContent || '0';
+      const totalF = document.getElementById('total-fats')?.textContent || '0';
+      if (finalCalEl) finalCalEl.textContent = totalCal;
+      if (finalPel) finalPel.textContent = totalP;
+      if (finalCel) finalCel.textContent = totalC;
+      if (finalFel) finalFel.textContent = totalF;
+
+      const mealType = document.querySelector('input[name="makeOwnMealType"]:checked');
+      const items = [];
+      if (mealType && mealType.value === 'Sandwich') {
+        const bread = document.querySelector('.bread-option.selected');
+        if (bread) items.push(bread.dataset.bread + ' (bread)');
+      }
+
+      document.querySelectorAll('.custom-option-row').forEach(row => {
+        if (row.offsetParent === null) return; // hidden
+        if (row.dataset.selected !== 'true') return;
+        const name = row.dataset.ingredient || (row.querySelector('label')?.textContent || '').trim();
+        const input = row.querySelector('.ingredient-grams');
+        const grams = input ? (parseFloat(input.value) || 0) : 0;
+        items.push(name + ' — ' + grams + 'g');
+      });
+
+      if (!listEl) return;
+      if (items.length === 0) {
+        listEl.textContent = 'No ingredients selected';
+      } else {
+        listEl.innerHTML = '<ul>' + items.map(i => '<li>' + i + '</li>').join('') + '</ul>';
+      }
+    }
+
+    function selectBreadOption(option) {
+    document.querySelectorAll('.bread-option').forEach(item => {
+      item.classList.remove('selected');
+      item.dataset.selected = 'false';
+    });
+    option.classList.add('selected');
+    option.dataset.selected = 'true';
+    calculateTotals();
+    updateSummary();
+  }
+
+  function setupCustomOptionRow(row) {
+    const input = row.querySelector('.ingredient-grams');
+    if (!input) return;
+    const step = parseInt(input.step) || 10;
+    input.step = step;
+    input.min = 0;
+    input.value = 0;
+    input.disabled = true;
+    input.readOnly = true;
+    row.classList.remove('selected');
+    row.dataset.selected = 'false';
+
+    row.addEventListener('click', function(event) {
+      if (event.target.closest('input') || event.target.closest('button')) return;
+      const selected = row.classList.contains('selected');
+      if (selected) {
+        input.value = 0;
+        input.disabled = true;
+        row.classList.remove('selected');
+        row.dataset.selected = 'false';
+      } else {
+        input.value = step;
+        input.disabled = false;
+        row.classList.add('selected');
+        row.dataset.selected = 'true';
+      }
+      updateIngredientNutrition(input);
+      updateSummary();
+    });
+
+    input.addEventListener('click', function(event) {
+      event.stopPropagation();
+    });
+
+    input.addEventListener('input', function() {
+      // mark selected when >0
+      if ((parseFloat(this.value) || 0) > 0) {
+        row.classList.add('selected');
+        row.dataset.selected = 'true';
+      } else {
+        row.classList.remove('selected');
+        row.dataset.selected = 'false';
+      }
+      updateIngredientNutrition(this);
+      updateSummary();
+    });
+  }
+
+  document.addEventListener('DOMContentLoaded', function() {
+    document.querySelectorAll('.category-filter-btn').forEach(button => {
+      button.addEventListener('click', function() {
+        showCategory(this.dataset.category);
+      });
+    });
+
+    document.querySelectorAll('input[name="makeOwnMealType"]').forEach(radio => {
+      radio.addEventListener('change', updateSandwichOptions);
+    });
+
+    document.querySelectorAll('.bread-option').forEach(option => {
+      option.addEventListener('click', function() {
+        selectBreadOption(this);
+      });
+      option.dataset.selected = option.classList.contains('selected') ? 'true' : 'false';
+    });
+
+    document.querySelectorAll('.custom-option-row').forEach(setupCustomOptionRow);
+
+    // Initialize accordion UI and quantity controls for Make Your Own
+    initAccordion('sandwichOptions');
+    initAccordion('mealOptions');
+    addQuantityControls();
+
+    document.querySelectorAll('.ingredient-grams').forEach(input => {
+      input.addEventListener('input', function() {
+        updateIngredientNutrition(this);
+      });
+      // initialize displayed nutrition for disabled inputs
+      updateIngredientNutrition(input);
+    });
+
+    const addCustomBuild = document.getElementById('addCustomBuildBtn');
+    if (addCustomBuild) addCustomBuild.addEventListener('click', function() {
+      const selectedType = document.querySelector('input[name="makeOwnMealType"]:checked');
+      if (!selectedType) return;
+      addCustomBuildToCart(selectedType.value);
+    });
+
+    // Default category display
+    showCategory('Breakfast');
+    // initialize totals
+    calculateTotals();
+    // ensure summary is in sync
+    updateSummary();
+  });
+</script>
 
 <!-- JS (لازم يكون تحت) -->
 <script src="BHW.js"></script>
